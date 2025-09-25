@@ -1,0 +1,536 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <!--リンクするな！検索するな！をここに記述-->
+    <meta name="robots" content="nofollow,noindex">
+
+    <!--viewportをここに記述-->
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <!--normalize.cssをここで読み込み-->
+    <link rel="stylesheet" href="css/normalize.css">
+    <!--index.cssをここで読み込み-->
+    <link rel="stylesheet" href="css/index.css">
+
+    <link rel="stylesheet" href="css/lightbox.min.css">
+
+    <!-- Googlefonts -->
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+HU:wght@100..400&display=swap" rel="stylesheet"> -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&family=Kiwi+Maru&family=Playwrite+HU:wght@100..400&family=WDXL+Lubrifont+TC&family=Zen+Maru+Gothic&display=swap"
+        rel="stylesheet">
+
+    <!--fontawesomeをここで読み込み-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- faviconここで読み込み -->
+    <link rel="icon" type="images/favicon.ico" href="images/ho-mu.ico">
+
+    <!--jQueryをここで読み込み-->
+    <script src="https://code.jquery.com/jquery-2.2.3.min.js"></script>
+
+    <!--ハンバーガーメニューの開閉コードをここに記述　共通--------------------------------------------->
+    <script>
+        $(document).ready(function () {
+            $('#hamburger').on('click', function () {
+                $('#navi').toggleClass('nav-open');
+            });
+        });
+    </script>
+
+    <!--lightboxコードをここに記述-->
+    <script src="js/lightbox.min.js"></script>
+
+
+    <!--メインイメージスクロールコードをここに記述-->
+    <script>
+
+        $(window).scroll(function () {
+            let scrollPosition = $(window).scrollTop();
+
+            // 表示する画像のインデックスを決定
+            let index = 0;
+            if (scrollPosition < 50) {
+                index = 0;
+            } else if (scrollPosition < 200) {
+                index = 1;
+            } else {
+                index = 2;
+            }
+
+            // 左側の画像を切り替え
+            $('.left-image').removeClass('show').addClass('hide');
+            $('.left-image').eq(index).removeClass('hide').addClass('show');
+
+            // 右側の画像を切り替え
+            $('.right-image').removeClass('show').addClass('hide');
+            $('.right-image').eq(index).removeClass('hide').addClass('show');
+        });
+
+    </script>
+
+
+    <title>獅子吼高原</title>
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="logo-box">
+                <a href="index.html" class="headA"><img src="images/header.webp" alt="獅子吼高原" id="top"></a>
+            </div><!--logo-box-->
+
+            <!-- ハンバーガーメニュー -->
+            <button type="button" class="headC" id="hamburger">
+                <span class="fa fa-bars"></span>
+            </button>
+
+
+            <div id="navi">
+                <ul>
+                    <li><a href="#top" class="active">ホーム</a>
+                        <ul class="dropdown">
+                            <li><a href="#info">お知らせ</a></li>
+                            <li><a href="#gallery">フォトギャラリー</a></li>
+                            <li><a href="#food">グルメスポット</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="sky.html">スカイ獅子吼</a>
+                        <ul class="dropdown">
+                            <li><a href="sky.html#paraglider">パラグライダー</a></li>
+                            <li><a href="sky.html#kougen">高原センター</a></li>
+                            <li><a href="sky.html#cart">カート</a></li>
+                            <li><a href="sky.html#sori">そりゲレンデ</a></li>
+                            <li><a href="sky.html#dogrun">ドッグラン</a></li>
+                            <li><a href="sky.html#gondra">ゴンドラ</a></li>
+                            <li><a href="sky.html#tozan">登山</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="park.html">パーク獅子吼</a>
+                        <ul class="dropdown">
+                            <li><a href="park.html#kouryu">交流エリア</a></li>
+                            <li><a href="park.html#shishi">獅子ワールド館</a></li>
+                            <li><a href="park.html#fureai">ふれあい館</a></li>
+                            <li><a href="park.html#bbq">ＢＢＱ</a></li>
+                            <li><a href="park.html#hiroba">池辺いこいの広場</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="syuuhen.html">周辺施設</a>
+                        <ul class="dropdown">
+                            <li><a href="syuuhen.html#school-1">獅子吼高原<br>パラグライダースクール</a></li>
+                            <li><a href="syuuhen.html#school-2">スカイ高原<br>パラグライダースクール</a></li>
+                            <li><a href="syuuhen.html#kontyuukan">ふれあい昆虫館</a></li>
+                            <li><a href="syuuhen.html#jumoku">樹木公園</a></li>
+                            <li><a href="syuuhen.html#hime">白山比咩神社</a></li>
+                            <li><a href="syuuhen.html#kinkenguu">金剣宮</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="access.html">アクセス</a>
+                        <ul class="dropdown">
+                            <li><a href="access.html#shisetu">施設概要</a></li>
+                            <li><a href="access.html#access">アクセス</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="q_a.html">よくある質問</a>
+                        <ul class="dropdown">
+                            <li><a href="q_a.html#weather">気候・気温</a></li>
+                            <li><a href="q_a.html#facility">施設</a></li>
+                            <li><a href="q_a.html#about-park">パーク獅子吼</a></li>
+                            <li><a href="q_a.html#about-sky">スカイ獅子吼</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div><!--navi-->
+        </div><!--container-->
+    </header>
+
+
+    <div class="small-main">
+        <p>標高約６５０ｍ。獅子吼高原山頂からの眺望は爽快そのものです♪<br>
+            ぐーんと登りやすくなったゴンドラに乗って、<br>まずはぶーんと山頂に目指してＧＯ！
+        </p>
+    </div>
+    <div class="main-image">
+
+        <!-- main画像左 -->
+        <div class="left-box">
+            <img src="images/main_sky_3.jpg" alt="もりすぎ" class="left-image image show">
+            <img src="images/main_sky_1.jpg" alt="現実" class="left-image image hide">
+            <img src="images/main_sky_2.jpg" alt="現実" class="left-image image hide">
+
+            <a class="image-text left-text" href="sky.html">SKY</a>
+        </div>
+
+
+
+        <!-- main画像右 -->
+        <div class="right-box">
+            <img src="images/main_park_2.jpg" alt="現実" class="right-image image show">
+            <img src="images/main_park_1.jpg" alt="現実" class="right-image image hide">
+            <img src="images/main_park_3.jpg" alt="現実" class="right-image image hide">
+
+            <a class="image-text right-text" href="park.html">PARK</a>
+        </div>
+
+        <div class="main-massege">
+            <p>標高約６５０ｍ。獅子吼高原山頂からの眺望は爽快そのものです♪<br>
+                ぐーんと登りやすくなったゴンドラに乗って、<br>まずはぶーんと山頂に目指してＧＯ！
+            </p>
+        </div>
+
+    </div><!--main_image-->
+
+    <section class="info" id="info">
+        <article class="oshirase-box">
+            <h2 class="h2-font">お知らせ<span class="h2-span"> -NEWS-</span></h2>
+            <table class="news-table">
+                <tbody>
+                    <tr>
+                        <td class="date">2025年05月01日</td>
+                        <td><span class="label">【獅子吼】</span></td>
+                        <td class="text">新たに屋内に「ぴくにっく広場」がオープン！</td>
+
+                    </tr>
+                    <tr>
+                        <td class="date">2025年04月25日</td>
+                        <td><span class="label">【獅子吼】</span></td>
+                        <td class="text">スカイ獅子吼ゴンドラの運行開始について</td>
+
+                    </tr>
+                    <tr>
+                        <td class="date">2025年04月10日</td>
+                        <td><span class="label">【獅子吼】</span></td>
+                        <td class="text">スカイ獅子吼オープンの延期について</td>
+
+                    </tr>
+                    <tr>
+                        <td class="date">2025年03月25日</td>
+                        <td><span class="label">【獅子吼】</span></td>
+                        <td class="text">令和７年度のゴンドラ運行日程が決定しました。</td>
+
+                    </tr>
+                </tbody>
+            </table>
+
+        </article><!--oshirase-box-->
+
+        <article class="calendar-box">
+            <h2 class="h2-font">カレンダー<span class="h2-span"> -CALENDAR-</span></h2>
+            <div class="calendar-area">
+                <a href="images/gonndora-calendar.png" data-lightbox="calendar" data-title="ゴンドラ営業カレンダー"><img
+                        src="images/gonndora-calendar.png" alt="ゴンドラカレンダー" class="calendar"></a>
+            </div>
+
+
+        </article><!-- calendar-box -->
+    </section><!--info-->
+
+    <div class="gallery" id="gallery">
+        <ul class="carousel">
+            <a href="images/gallery_map.jpg" data-lightbox="gallery-photo" data-title="登山マップ">
+                <li class="item"><img src="images/gallery_map.jpg" alt="登山マップ"></li>
+            </a>
+            <a href="images/gallery_haru1.jpg" data-lightbox="gallery-photo" data-title="春の登山の様子">
+                <li class="item"><img src="images/gallery_haru1.jpg" alt="春の登山の様子1"></li>
+            </a>
+            <a href="images/gallery_haru2.jpg" data-lightbox="gallery-photo" data-title="春の登山の様子">
+                <li class="item"><img src="images/gallery_haru2.jpg" alt="春の登山の様子2"></li>
+            </a>
+            <a href="images/gallery_haru3.jpg" data-lightbox="gallery-photo" data-title="春の登山の様子">
+                <li class="item"><img src="images/gallery_haru3.jpg" alt="春の登山の様子3"></li>
+            </a>
+            <a href="images/gallery_haru4.jpg" data-lightbox="gallery-photo" data-title="春の登山の様子">
+                <li class="item"><img src="images/gallery_haru4.jpg" alt="春の登山の様子4"></li>
+            </a>
+            <a href="images/gallery_haru5.jpg" data-lightbox="gallery-photo" data-title="春の登山の様子">
+                <li class="item"><img src="images/gallery_haru5.jpg" alt="春の登山の様子5"></li>
+            </a>
+            <a href="images/gallery_haru6.jpg" data-lightbox="gallery-photo" data-title="春の登山の様子">
+                <li class="item"><img src="images/gallery_haru6.jpg" alt="春の登山の様子6"></li>
+            </a>
+            <a href="images/gallery_haru7.jpg" data-lightbox="gallery-photo" data-title="春の登山の様子">
+                <li class="item"><img src="images/gallery_haru7.jpg" alt="春の登山の様子7"></li>
+            </a>
+            <a href="images/gallery_aki1.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki1.jpg" alt="秋の登山の様子1"></li>
+            </a>
+            <a href="images/gallery_aki2.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki2.jpg" alt="秋の登山の様子2"></li>
+            </a>
+            <a href="images/gallery_aki3.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki3.jpg" alt="秋の登山の様子3"></li>
+            </a>
+            <a href="images/gallery_aki4.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki4.jpg" alt="秋の登山の様子4"></li>
+            </a>
+            <a href="images/gallery_aki5.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki5.jpg" alt="秋の登山の様子5"></li>
+            </a>
+            <a href="images/gallery_aki6.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki6.jpg" alt="秋の登山の様子6"></li>
+            </a>
+            <a href="images/gallery_aki7.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki7.jpg" alt="秋の登山の様子7"></li>
+            </a>
+            <a href="images/gallery_aki8.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki8.jpg" alt="秋の登山の様子8"></li>
+            </a>
+
+
+            <a href="images/gallery_map.jpg" data-lightbox="gallery-photo" data-title="登山マップ">
+                <li class="item"><img src="images/gallery_map.jpg" alt="登山マップ"></li>
+            </a>
+            <a href="images/gallery_haru1.jpg" data-lightbox="gallery-photo" data-title="春の登山の様子">
+                <li class="item"><img src="images/gallery_haru1.jpg" alt="春の登山の様子1"></li>
+            </a>
+            <a href="images/gallery_haru2.jpg" data-lightbox="gallery-photo" data-title="春の登山の様子">
+                <li class="item"><img src="images/gallery_haru2.jpg" alt="春の登山の様子2"></li>
+            </a>
+            <a href="images/gallery_haru3.jpg" data-lightbox="gallery-photo" data-title="春の登山の様子">
+                <li class="item"><img src="images/gallery_haru3.jpg" alt="春の登山の様子3"></li>
+            </a>
+            <a href="images/gallery_haru4.jpg" data-lightbox="gallery-photo" data-title="春の登山の様子">
+                <li class="item"><img src="images/gallery_haru4.jpg" alt="春の登山の様子4"></li>
+            </a>
+            <a href="images/gallery_haru5.jpg" data-lightbox="gallery-photo" data-title="春の登山の様子">
+                <li class="item"><img src="images/gallery_haru5.jpg" alt="春の登山の様子5"></li>
+            </a>
+            <a href="images/gallery_haru6.jpg" data-lightbox="gallery-photo" data-title="春の登山の様子">
+                <li class="item"><img src="images/gallery_haru6.jpg" alt="春の登山の様子6"></li>
+            </a>
+            <a href="images/gallery_haru7.jpg" data-lightbox="gallery-photo" data-title="春の登山の様子">
+                <li class="item"><img src="images/gallery_haru7.jpg" alt="春の登山の様子7"></li>
+            </a>
+            <a href="images/gallery_aki1.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki1.jpg" alt="秋の登山の様子1"></li>
+            </a>
+            <a href="images/gallery_aki2.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki2.jpg" alt="秋の登山の様子2"></li>
+            </a>
+            <a href="images/gallery_aki3.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki3.jpg" alt="秋の登山の様子3"></li>
+            </a>
+            <a href="images/gallery_aki4.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki4.jpg" alt="秋の登山の様子4"></li>
+            </a>
+            <a href="images/gallery_aki5.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki5.jpg" alt="秋の登山の様子5"></li>
+            </a>
+            <a href="images/gallery_aki6.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki6.jpg" alt="秋の登山の様子6"></li>
+            </a>
+            <a href="images/gallery_aki7.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki7.jpg" alt="秋の登山の様子7"></li>
+            </a>
+            <a href="images/gallery_aki8.jpg" data-lightbox="gallery-photo" data-title="秋の登山の様子">
+                <li class="item"><img src="images/gallery_aki8.jpg" alt="秋の登山の様子8"></li>
+            </a>
+
+
+        </ul>
+    </div><!--gallery-->
+
+    <section class="food" id="food">
+        <!-- 高原カフェ 左側-->
+        <article class="container-left">
+
+            <div class="text-wrapper">
+                <div class="background-image"></div>
+                <div class="food-text">
+                    <h2 class="h2-font">高原カフェ</h2>
+                    <p>
+                        ゴンドラの先は絶景スポット！<br>
+                        キッズコーナーやカフェもある獅子吼高原で、<br>景色とコーヒーをゆったり満喫♪
+                    </p>
+                </div>
+            </div>
+
+            <div class="food-photo">
+                <img src="images/kougen_cafe_1.jpg" alt="こだわりコーヒー">
+                <img src="images/kougen_cafe_2.jpg" alt="こだわりパンケーキ">
+            </div>
+        </article>
+
+
+
+
+        <!-- 獅子吼高原グルメスポット -->
+
+        <article class="container-right">
+
+            <div class="text-wrapper">
+                <div class="background-image1"></div>
+                <div class="food-text">
+                    <h2 class="h2-font">獅子吼高原グルメスポット</h2>
+                    <p>
+                        <br>
+                        獅子吼高原の周辺グルメは、<br>スイーツから定食まで地元の味が盛りだくさん♪<br>
+                        家族や友達と美味しいひとときを！
+                    </p>
+                </div>
+            </div>
+
+            <div class="food-photo">
+                <a href="images/syuuhen_gourmet_1.jpg" data-lightbox="lightbox-food" data-title="獅子吼高原グルメスポット"><img
+                        src="images/syuuhen_gourmet_1.jpg" alt="獅子吼高原グルメスポット"></a>
+                <a href="images/syuuhen_gourmet_2.jpg" data-lightbox="lightbox-food" data-title="獅子吼高原周辺グルメスポット"><img
+                        src="images/syuuhen_gourmet_2.jpg" alt="獅子吼高原周辺グルメスポット"></a>
+            </div>
+        </article>
+    </section><!--food-->
+
+
+    <!-- youtube -->
+    <section class="youtube-box">
+
+        <div class="youtube-image">
+            <div class="responsive-iframe">
+
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/c05qZGmyS2A?si=DYmM39kWfpm0HMrd"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="youtube-wrapper">
+            <div class="background-image2"></div>
+            <div class="youtube-text">
+                <h2>獅子吼高原公式ＰＶ<br>「大空へ羽ばたこう」</h2>
+                <p>翼がなくても、空は飛べる</p>
+                <p>石川旅の空中ステージ</p>
+
+            </div>
+        </div>
+
+    </section>
+
+
+
+    <footer>
+        <div class="container">
+
+
+            <div class="footB">
+                <div class="footB_menu">
+                    <h3><a href="#top">ホーム</a></h3>
+                    <ul>
+                        <li><a href="#info">お知らせ</a></li>
+                        <li><a href="#gallery">フォトギャラリー</a></li>
+                        <li><a href="#food">グルメスポット</a></li>
+
+                    </ul>
+
+                </div><!--footB_menu-->
+
+
+
+                <div class="footB_menu">
+                    <h3><a href="sky.html">スカイ獅子吼</a></h3>
+                    <ul>
+                        <li><a href="sky.html#paraglider">パラグライダー</a></li>
+                        <li><a href="sky.html#kougen">高原センター</a></li>
+                        <li><a href="sky.html#cart">カート</a></li>
+                        <li><a href="sky.html#sori">そりゲレンデ</a></li>
+                        <li><a href="sky.html#dogrun">ドッグラン</a></li>
+                        <li><a href="sky.html#gondra">ゴンドラ</a></li>
+                        <li><a href="sky.html#tozan">登山</a></li>
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="park.html">パーク獅子吼</a></h3>
+                    <ul>
+                        <li><a href="park.html#kouryu">交流エリア</a></li>
+                        <li><a href="park.html#shishi">獅子ワールド館</a></li>
+                        <li><a href="park.html#fureai">ふれあい館</a></li>
+                        <li><a href="park.html#bbq">ＢＢＱ</a></li>
+                        <li><a href="park.html#hiroba">池辺いこいの広場</a></li>
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="syuuhen.html">周辺施設</a></h3>
+                    <ul>
+                        <li><a href="syuuhen.html#school-1">獅子吼高原<br>パラグライダー<br>スクール</a></li>
+                        <li><a href="syuuhen.html#school-2">スカイ獅子吼<br>パラグライダー<br>スクール</a></li>
+                        <li><a href="syuuhen.html#kontyuukan">ふれあい昆虫館</a></li>
+                        <li><a href="syuuhen.html#jumoku">樹木公園</a></li>
+                        <li><a href="syuuhen.html#hime">白山比咩神社</a></li>
+                        <li><a href="syuuhen.html#kinkenguu">金剣宮</a></li>
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="access.html">アクセス</a></h3>
+                    <ul>
+                        <li><a href="access.html#shisetu">施設概要</a></li>
+                        <li><a href="access.html#access">アクセス</a></li>
+
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="q_a.html">よくある質問</a></h3>
+                    <ul>
+                        <li><a href="q_a.html#weather">気候・気温</a></li>
+                        <li><a href="q_a.html#facility">施設</a></li>
+                        <li><a href="q_a.html#about-park">パーク獅子吼</a></li>
+                        <li><a href="q_a.html#about-sky">スカイ獅子吼</a></li>
+
+                    </ul>
+                </div><!--footB_menu-->
+
+
+            </div><!--footB-->
+
+            <div class="footA">
+                <img src="images/logo.webp" alt="獅子吼高LOGOO">
+
+                <div class="footer-right">
+                    <div class="footer-text">
+                        <h2>獅子吼高原</h2>
+                        <p>〒920-2113 石川県白山市八幡町リ１１０番地<br>
+                            <a href="https://city-hakusan.com/shishiku/"
+                                target="_blank">https://city-hakusan.com/shishiku/</a>
+                        </p>
+                        <p>ゴンドラに関するお問い合わせは076-272-0600まで、<br>
+                            獅子ワールド館やその他のパーク獅子吼スカイ獅子吼エリアの園地に<br>関するお問い合わせは076-273-8449までどうぞ。</p>
+
+                    </div>
+                    <div class="sns-icon">
+                        <a href="https://city-hakusan.com/shishiku/" target="_blank"><img src="images/top_qr.webp"
+                                alt="ホームページURL"></a>
+                        <a href="https://www.instagram.com/shishikukogen?igsh=eTZuM25udzg2Zmxr" target="_blank"><img
+                                src="images/Instagram.webp" alt="InstagramのURL"></a>
+                        <a href="https://www.facebook.com/share/1BA4dkmYhJ/?mibextid=wwXIfr" target="_blank"><img
+                                src="images/Facebook.webp" alt="FacebookのURL"></a>
+                        <a href="https://x.com/hakusansi_kanko/status/1953755226554741083" target="_blank"><img
+                                src="images/X.webp" alt="XのURL"></a>
+                    </div>
+                </div>
+
+            </div><!--footA-->
+
+
+            <div class="footC">
+                <small>&copy; team Precure. All rights reserved.</small>
+            </div><!--footC-->
+
+        </div><!--container-->
+
+    </footer>
+
+    <a href="#top" class="gotop"><img src="images/top.webp" alt="トップに戻る"></a>
+</body>
+
+</html>

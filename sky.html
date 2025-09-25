@@ -1,0 +1,590 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <!--リンクするな！検索するな！をここに記述-->
+    <meta name="robots" content="nofollow,noindex">
+
+    <!--viewportをここに記述-->
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <!--normalize.cssをここで読み込み-->
+    <link rel="stylesheet" href="css/normalize.css">
+    <!--index.cssをここで読み込み-->
+    <link rel="stylesheet" href="css/sky.css">
+    <!--lightboxをここで読み込み-->
+    <link rel="stylesheet" href="css/lightbox.min.css">
+
+    <!-- Googlefonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kaisei+Decol&family=Raleway:ital,wght@0,100..900;1,100..900&family=Zen+Maru+Gothic&display=swap"
+        rel="stylesheet">
+
+
+
+    <!--fontawesomeをここで読み込み-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- faviconここで読み込み -->
+    <link rel="icon" type="images/favicon.ico" href="images/ao1.ico">
+
+    <!--jQueryをここで読み込み-->
+    <script src="https://code.jquery.com/jquery-2.2.3.min.js"></script>
+
+    <!--ハンバーガーメニューの開閉コードをここに記述　共通--------------------------------------------->
+    <script>
+        $(document).ready(function () {
+            $('#hamburger').on('click', function () {
+                $('#navi').toggleClass('nav-open');
+            });
+        });
+    </script>
+
+
+    <!--lightboxコードをここに記述-->
+    <script src="js/lightbox.min.js"></script>
+
+    <title>獅子吼高原：スカイ獅子吼</title>
+
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo-box">
+                <a href="index.html" class="headA"><img src="images/header.webp" alt="獅子吼高原" id="top"></a>
+            </div><!--logo-box-->
+
+            <!-- ハンバーガーメニュー -->
+            <button type="button" class="headC" id="hamburger">
+                <span class="fa fa-bars"></span>
+            </button>
+
+
+            <div id="navi">
+                <ul>
+                    <li><a href="index.html">ホーム</a>
+                        <ul class="dropdown">
+                            <li><a href="index.html#info">お知らせ</a></li>
+                            <li><a href="index.html#gallery">フォトギャラリー</a></li>
+                            <li><a href="index.html#food">グルメスポット</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#top" class="active">スカイ獅子吼</a>
+                        <ul class="dropdown">
+                            <li><a href="#paraglider">パラグライダー</a></li>
+                            <li><a href="#kougen">高原センター</a></li>
+                            <li><a href="#cart">カート</a></li>
+                            <li><a href="#sori">そりゲレンデ</a></li>
+                            <li><a href="#dogrun">ドッグラン</a></li>
+                            <li><a href="#gondra">ゴンドラ</a></li>
+                            <li><a href="#tozan">登山</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="park.html">パーク獅子吼</a>
+                        <ul class="dropdown">
+                            <li><a href="park.html#kouryu">交流エリア</a></li>
+                            <li><a href="park.html#shishi">獅子ワールド館</a></li>
+                            <li><a href="park.html#fureai">ふれあい館</a></li>
+                            <li><a href="park.html#bbq">ＢＢＱ</a></li>
+                            <li><a href="park.html#hiroba">池辺いこいの広場</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="syuuhen.html">周辺施設</a>
+                        <ul class="dropdown">
+                            <li><a href="syuuhen.html#school-1">獅子吼高原<br>パラグライダースクール</a></li>
+                            <li><a href="syuuhen.html#school-2">スカイ高原<br>パラグライダースクール</a></li>
+                            <li><a href="syuuhen.html#kontyuukan">ふれあい昆虫館</a></li>
+                            <li><a href="syuuhen.html#jumoku">樹木公園</a></li>
+                            <li><a href="syuuhen.html#hime">白山比咩神社</a></li>
+                            <li><a href="syuuhen.html#kinkenguu">金剣宮</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="access.html">アクセス</a>
+                        <ul class="dropdown">
+                            <li><a href="access.html#shisetu">施設概要</a></li>
+                            <li><a href="access.html#access">アクセス</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="q_a.html">よくある質問</a>
+                        <ul class="dropdown">
+                            <li><a href="q_a.html#weather">気候・気温</a></li>
+                            <li><a href="q_a.html#facility">施設</a></li>
+                            <li><a href="q_a.html#about-park">パーク獅子吼</a></li>
+                            <li><a href="q_a.html#about-sky">スカイ獅子吼</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div><!--navi-->
+        </div><!--container-->
+    </header>
+
+
+
+    <!--メイン画像-->
+
+    <div class="main-image">
+        <img src="images/page2_main1.jpg" alt="メイン画像">
+        <div class="main-text-box">
+            <h1>美しい手取川扇状地が一望のもと</h1>
+            <h2>パーク獅子吼からゴンドラに乗ってスカイ獅子吼へ！</h2>
+            <p>標高650mの高原から、教科書に出てくるような美しい扇状地が見渡せます。白山平野から遠く日本海まで一望のもと。</p>
+        </div>
+        <div class="small-text-box">
+            <h1>美しい手取川扇状地が一望のもと</h1>
+            <h2>パーク獅子吼からゴンドラに乗って<br>スカイ獅子吼へ！</h2>
+            <p>標高650mの高原から、教科書に出てくるような美しい扇状地が<br>見渡せます。白山平野から遠く日本海まで一望のもと。</p>
+        </div>
+    </div>
+
+    <!-- <img src="image/page2_main1.jpg" alt="メイン画像１"> -->
+    <div class="main-info-text">
+        <p>
+            この景色を堪能しながら、スィーツやドリンクを楽しめるのが「高原のカフェ」。<br>雲をイメージしたホイップクリームがふんわり乗ったフレンチトーストや、<br>フレンチプレス式のコーヒーと軽食メニューが揃っています。<br>
+
+            <br>旧ゲレンデを周回する自動運転のカートに乗れば、お子様も運転手気分を味わえます。<br>そりゲレンデを滑り下りれば大人も子供も気分爽快！ドッグランもあります。<br><br>
+
+            また、獅子吼高原は日本海からのいい風が吹き、パラグライダーに最適の条件を備えています。<br>どなたでも観光用のタンデムフライト（インストラクターと2人乗り）が体験できますので、<br>パラグライダースクールにお申込みください。
+
+        </p>
+    </div>
+    <!--アイコン-->
+    <section class="icon">
+        <ul class="icon-list">
+            <li>
+                <a href="#paraglider"><img src="images/paraglider_icon.jpg" alt="パラグライダー" class="icon1"></a>
+                <p>パラグライダー</p>
+            </li>
+            <li>
+                <a href="#kougen">
+                    <img src="images/kougen_center_icon.jpg" alt="高原センター" class="icon2"></a>
+                <p>高原センター</p>
+            </li>
+            <li>
+                <a href="#cart">
+                    <img src="images/cart_icon.jpg" alt="カート" class="icon3"></a>
+                <p>カート</p>
+            </li>
+        </ul>
+
+        <ul class="icon-list">
+
+            <li>
+                <a href="#dogrun">
+                    <img src="images/dog_run_icon.jpg" alt="ドッグラン" class="icon4"></a>
+                <p>ドッグラン</p>
+            </li>
+            <li>
+                <a href="#gondra">
+                    <img src="images/gondra_icon.jpg" alt="ゴンドラ" class="icon5"></a>
+                <p>ゴンドラ</p>
+            </li>
+            <li>
+                <a href="#sori">
+                    <img src="images/sori_icon.jpg" alt="そり" class="icon6"></a>
+                <p>そり</p>
+            </li>
+            <li>
+                <a href="#tozan">
+                    <img src="images/tozan_icon.jpg" alt="登山" class="icon7"></a>
+                <p>登山</p>
+            </li>
+        </ul>
+    </section>
+
+
+    <!--パラグライダー紹介-->
+    <section class="section" id="paraglider">
+        <div class="container">
+            <div class="image-box">
+                <a href="images/paraglider.jpg" data-lightbox="paraglider" data-title="パラグライダー"><img
+                        src="images/paraglider.jpg" alt="パラグライダー" class="box-img"></a>
+            </div>
+            <div class="text-box">
+                <h2>パラグライダー</h2>
+                <p>獅子吼高原で体験できるタンデムフライトは、インストラクターと安全性の高いグライダーで空中散歩が楽しめます。
+                    <br>手取川や日本海を一望でき、子どもから高齢の方まで体力に関係なく参加可能。
+                    <br>キャンセル料不要で気軽に予約でき、記念撮影も可能。一日体験やライセンス取得コースもあり。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!--高原センター-->
+    <section class="section reverse" id="kougen">
+        <div class="container">
+            <div class="image-box">
+                <a href="images/kougen_center.jpg" data-lightbox="kougen" data-title="高原センター"><img
+                        src="images/kougen_center.jpg" alt="高原センター" class="box-img"></a>
+            </div>
+            <div class="text-box">
+                <h2>スカイ獅子吼 高原センター</h2>
+                <p>
+                    石川県白山市にある獅子吼高原の山頂にある施設で、ゴンドラでアクセスできます。
+                    <br>ここでは、金沢平野や日本海を一望できる絶景を楽しめるほか、高原カフェやドッグラン、そりゲレンデ、パラグライダースクールなど、様々なアクティビティや施設が利用できます。
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- カート -->
+
+    <section class="section" id="cart">
+        <div class="container">
+            <div class="image-box slideshow">
+                <a href="images/cart.jpg" data-lightbox="cart" data-title="カートイメージ"><img src="images/cart.jpg"
+                        alt="カート1" class="slide-img image1"></a>
+                <a href="images/cart_2.jpg" data-lightbox="cart" data-title="カート"><img src="images/cart.jpg" alt="カート2"
+                        class="slide-img image2"></a>
+                <a href="images/kidcart.jpg" data-lightbox="cart" data-title="カートイメージ"><img src="images/kidcart.jpg"
+                        alt="カート1" class="slide-img image3"></a>
+                <a href="images/cart_2.jpg" data-lightbox="cart" data-title="カート"><img src="images/cart_2.jpg"
+                        alt="カート2" class="slide-img image4"></a>
+            </div>
+            <div class="text-box">
+                <h2>カート</h2>
+                <p>青空の下で走る高原カート
+                    <br>獅子吼高原山頂を一周する約10分間の自動運転高原カート!家族連れに人気!
+                    <br>移動しながら標高650mのパノラマを感じる高原カート。
+                    <br>自動運転なのでお子様が運転してもOK!週末は運転席を取り合うチビッ子でいっぱいです。
+                    <br>
+                    <br>■高原カート情報 小学生以上 300円
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!--そり紹介-->
+    <section class="section reverse" id="sori">
+        <div class="container">
+            <div class="image-box">
+                <a href="images/sori.jpg" data-lightbox="sori" data-title="そり"><img src="images/sori.jpg" alt="そりゲレンデ"
+                        class="box-img"></a>
+            </div>
+            <div class="text-box">
+                <h2>そりゲレンデ</h2>
+                <p>そりゲレンデ
+                    広々した緑のソリゲレンデ家族のふれあいを大切にしています。
+                    <br>広大なゲレンデが広がる獅子吼高原。
+                    <br>ソリ遊びは、小さなお子様から大人のカップルの方まで楽しめます!ソリは貸出も行っているので手ぶらで来られてもOK!スノーシーズン以外はソリゲレンデに変わります♪
+                    大きな高低差を一気に駆け降りるソリは爽快感抜群！毎週末は小さいお子様連れの家族客で賑わっています。
+                    <br>
+                    <br>■ソリ貸出情報 レンタルソリ(小) 550円(税込)
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!--ドッグラン-->
+    <section class="section" id="dogrun">
+        <div class="container">
+            <div class="image-box slideshow">
+                <a href="images/dog_run1.jpg" data-lightbox="dogrun" data-title="ドッグラン">
+                    <img src="images/dog_run1.jpg" alt="ドッグラン1" class="slide-img image1" data-lightbox="dog_run1"
+                        data-title="ドッグラン1"></a>
+                <a href="images/dog_run2.jpg" data-lightbox="dogrun" data-title="ドッグラン">
+                    <img src="images/dog_run2.jpg" alt="ドッグラン2" class="slide-img image2" data-lightbox="dog_run2"
+                        data-title="ドッグラン2"></a>
+                <a href="images/dog_run3.jpg" data-lightbox="dogrun" data-title="ドッグラン">
+                    <img src="images/dog_run3.jpg" alt="ドッグラン3" class="slide-img image3" data-lightbox="dog_run3"
+                        data-title="ドッグラン3"></a>
+                <a href="images/dog_run4.jpg" data-lightbox="dogrun" data-title="インフォメーション">
+                    <img src="images/dog_run4.jpg" alt="ドッグラン4" class="slide-img image4" data-lightbox="dog_run4"
+                        data-title="ドッグラン4"></a>
+            </div>
+            <div class="text-box">
+                <h2>ドッグラン</h2>
+                <p>
+                    広～いドッグランはヒトもワンコも入場無料！
+                    <br>仲良しワンコがじゃれあう姿はずっと見ていたい愛くるしさです♪
+                    <br>ワンコだけじゃなく飼い主同士も仲良くなっちゃいますね！
+                    <br>いろんなワンコが楽しく遊べるよう、ルールやマナーの順守をお願いします♪！
+                    <br>なお、ペットのゴンドラ乗車は無料となっておりますので、お気軽にご利用ください。
+                    <br><br>※柵の強度や高さが大型犬に対応しておりませんので、小型中型犬用のドッグランとなっております。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!--ゴンドラ紹介-->
+    <section class="section reverse" id="gondra">
+        <div class="container">
+            <div class="image-box slideshow">
+                <a href="images/school1_7.jpg" data-lightbox="gondra" data-title="ゴンドラ">
+                    <img src="images/school1_7.jpg" alt="ゴンドラ1" class="slide-img image1" data-lightbox="gondra1"
+                        data-title="ゴンドラ1"></a>
+                <a href="images/gondra2.jpg" data-lightbox="gondra" data-title="ゴンドラ">
+                    <img src="images/gondra2.jpg" alt="ゴンドラ2" class="slide-img image2" data-lightbox="gondra2"
+                        data-title="ゴンドラ2"></a>
+                <a href="images/gondra.jpg" data-lightbox="gondra" data-title="ゴンドラ">
+                    <img src="images/gondra.jpg" alt="ゴンドラ1" class="slide-img image3" data-lightbox="gondra3"
+                        data-title="ゴンドラ3">
+                    <a href="images/page2_main3.jpg" data-lightbox="gondra" data-title="ゴンドラ">
+                        <img src="images/page2_main3.jpg" alt="ゴンドラ2" class="slide-img image4" data-lightbox="gondra4"
+                            data-title="ゴンドラ4"></a>
+            </div>
+            <div class="text-box">
+                <h2>獅子吼ゴンドラ</h2>
+                <p>フランス製高速ゴンドラで山麓から一気に獅子吼高原へ！
+                    <br>2009年に夜景100選登録された獅子吼高原。
+                    <br>冬はスノボード、夏はハングライダーなどのスカイスポーツ。高原の至る所から夜景を楽しめデートスポットとして毎週末イベントを開催しており、一年を通して老若男女問わず利用客で賑わいます。
+                    <br>様々なレジャーが集中する獅子吼高原にお客様を安全に運ぶため、ゴンドラは日々メンテナンスを行っております。
+                    <br><br>ゴンドラに関するお問い合わせは076-272-0600まで
+                </p>
+            </div>
+        </div>
+
+        <div class="container">
+            <!-- ここから -->
+            <div class="facility-box">
+                <h2 class="facility-title">ゴンドラ利用情報</h2>
+
+                <h3 class="section-title">通常運転時間：10時-17時（最終16時30分）</h3>
+                <p>営業期間：4月中旬-11月下旬【12月-3月は冬季休業】</p>
+
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>中学生以上大人</th>
+                            <th>小人</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>往復</td>
+                            <td>710円</td>
+                            <td>300円</td>
+                        </tr>
+                        <tr>
+                            <td>片道</td>
+                            <td>500円</td>
+                            <td>250円</td>
+                        </tr>
+                        <tr>
+                            <td>団体（20名以上）往復</td>
+                            <td>610円</td>
+                            <td>250円</td>
+                        </tr>
+                        <tr>
+                            <td>団体片道</td>
+                            <td>400円</td>
+                            <td>200円</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+
+                <p class="note">※障がい者割引がございます。
+                    <br>大人の方は往復300円、片道250円。小人は無料となります。くわしくは272-0600までお問い合わせください。
+                </p>
+
+                </table>
+            </div>
+            <!-- tableここまで -->
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </section>
+
+    <!--登山紹介-->
+    <section class="section" id="tozan">
+        <div class="container">
+            <div class="image-box slideshow">
+                <a href="images/tozan1.jpg" data-lightbox="tozan" data-title="登山"><img src="images/tozan1.jpg" alt="登山1"
+                        class="slide-img image1"></a>
+                <a href="images/tozan2.jpg" data-lightbox="tozan" data-title="登山マップ"><img src="images/tozan2.jpg"
+                        alt="登山2" class="slide-img image2"></a>
+                <a href="images/tozan3.jpeg" data-lightbox="tozan" data-title="登山"><img src="images/tozan3.jpeg"
+                        alt="登山3"></a>
+                <a href="images/tozan4.jpeg" data-lightbox="tozan" data-title="登山"><img src="images/tozan4.jpeg"
+                        alt="登山4" class="slide-img image4"></a>
+            </div>
+            <div class="text-box">
+                <h2>登山</h2>
+                <p>現在スカイ獅子吼の建つ山は、正確には後高山（しりたかやま）といいます。
+                    <br>本来の獅子吼は奥獅子吼山あたりを指しており、奥獅子吼の頂に登れば、スカイ獅子吼からは眺めることのできない白山方面の眺望も開け、四季を通じて楽しめるトレッキングコースとなっています。
+                    <br>春は新緑の中、カタクリやズミの花が見事に咲きそろい、秋になるとアケビ街道といわれるほど豊かな恵みの山道を楽しめます。
+                    <br>山麓からの登山道もございますが、ゴンドラで山頂まで登れば、高低差の少ない快適な尾根歩きが楽しめます。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!--ギャラリー-->
+    <div class="gallery">
+        <ul class="carousel">
+            <a href="images/page2_main2.jpg" data-lightbox="tozan1" data-title="パラグライダー">
+                <li class="item"><img src="images/page2_main2.jpg" alt="メイン画像１"></li>
+            </a>
+            <a href="images/page2_main3.jpg" data-lightbox="tozan1" data-title="ゴンドラ">
+                <li class="item"><img src="images/page2_main3.jpg" alt="メイン画像２"></li>
+            </a>
+            <a href="images/page2_main4.jpg" data-lightbox="tozan1" data-title="カフェ">
+                <li class="item"><img src="images/page2_main4.jpg" alt="メイン画像３"></li>
+            </a>
+            <a href="images/page2_main5.jpg" data-lightbox="tozan1" data-title="白山比咩神社">
+                <li class="item"><img src="images/page2_main5.jpg" alt="メイン画像４"></li>
+            </a>
+            <a href="images/page2_main3.jpg" data-lightbox="tozan1" data-title="パラグライダー">
+                <li class="item"><img src="images/page2_main1.jpg" alt="メイン画像１"></li>
+            </a>
+            <a href="images/page2_main1.jpg" data-lightbox="tozan1" data-title="パラグライダー">
+                <li class="item"><img src="images/page2_main2.jpg" alt="メイン画像１"></li>
+            </a>
+            <a href="images/page2_main3.jpg" data-lightbox="tozan1" data-title="ゴンドラ">
+                <li class="item"><img src="images/page2_main3.jpg" alt="メイン画像２"></li>
+            </a>
+            <a href="images/page2_main4.jpg" data-lightbox="tozan1" data-title="カフェ">
+                <li class="item"><img src="images/page2_main4.jpg" alt="メイン画像３"></li>
+            </a>
+            <a href="images/page2_main5.jpg" data-lightbox="tozan1" data-title="白山比咩神社">
+                <li class="item"><img src="images/page2_main5.jpg" alt="メイン画像４"></li>
+            </a>
+            <a href="images/page2_main1.jpg" data-lightbox="tozan1" data-title="パラグライダー">
+                <li class="item"><img src="images/page2_main1.jpg" alt="メイン画像１"></li>
+            </a>
+        </ul>
+    </div><!--gallery-->
+
+    <!--フッター-->
+
+    <footer>
+        <div class="footer-container">
+
+
+            <div class="footB">
+                <div class="footB_menu">
+                    <h3><a href="index.html">ホーム</a></h3>
+                    <ul>
+                        <li><a href="index.html#info">お知らせ</a></li>
+                        <li><a href="index.html#gallery">フォトギャラリー</a></li>
+                        <li><a href="index.html#food">グルメスポット</a></li>
+
+                    </ul>
+
+                </div><!--footB_menu-->
+
+
+
+                <div class="footB_menu">
+                    <h3><a href="#top">スカイ獅子吼</a></h3>
+                    <ul>
+                        <li><a href="#paraglider">パラグライダー</a></li>
+                        <li><a href="#kougen">高原センター</a></li>
+                        <li><a href="#cart">カート</a></li>
+                        <li><a href="#sori">そりゲレンデ</a></li>
+                        <li><a href="#dogrun">ドッグラン</a></li>
+                        <li><a href="#gondra">ゴンドラ</a></li>
+                        <li><a href="#tozan">登山</a></li>
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="park.html">パーク獅子吼</a></h3>
+                    <ul>
+                        <li><a href="park.html#kouryu">交流エリア</a></li>
+                        <li><a href="park.html#shishi">獅子ワールド館</a></li>
+                        <li><a href="park.html#fureai">ふれあい館</a></li>
+                        <li><a href="park.html#bbq">ＢＢＱ</a></li>
+                        <li><a href="park.html#hiroba">池辺いこいの広場</a></li>
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="syuuhen.html">周辺施設</a></h3>
+                    <ul>
+                        <li><a href="syuuhen.html#school-1">獅子吼高原<br>パラグライダー<br>スクール</a></li>
+                        <li><a href="syuuhen.html#school-2">スカイ獅子吼<br>パラグライダー<br>スクール</a></li>
+                        <li><a href="syuuhen.html#kontyuukan">ふれあい昆虫館</a></li>
+                        <li><a href="syuuhen.html#jumoku">樹木公園</a></li>
+                        <li><a href="syuuhen.html#hime">白山比咩神社</a></li>
+                        <li><a href="syuuhen.html#kinkenguu">金剣宮</a></li>
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="access.html">アクセス</a></h3>
+                    <ul>
+                        <li><a href="access.html#shisetu">施設概要</a></li>
+                        <li><a href="access.html#access">アクセス</a></li>
+
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="q_a.html">よくある質問</a></h3>
+                    <ul>
+                        <li><a href="q_a.html#weather">気候・気温</a></li>
+                        <li><a href="q_a.html#facility">施設</a></li>
+                        <li><a href="q_a.html#about-park">パーク獅子吼</a></li>
+                        <li><a href="q_a.html#about-sky">スカイ獅子吼</a></li>
+
+                    </ul>
+                </div><!--footB_menu-->
+
+
+            </div><!--footB-->
+
+            <div class="footA">
+                <img src="images/logo.webp" alt="獅子吼高LOGOO">
+
+                <div class="footer-right">
+                    <div class="footer-text">
+                        <h2>獅子吼高原</h2>
+                        <p>〒920-2113 石川県白山市八幡町リ１１０番地<br>
+                            <a href="https://city-hakusan.com/shishiku/"
+                                target="_blank">https://city-hakusan.com/shishiku/</a>
+                        </p>
+                        <p>ゴンドラに関するお問い合わせは076-272-0600まで、<br>
+                            獅子ワールド館やその他のパーク獅子吼スカイ獅子吼エリアの園地に<br>関するお問い合わせは076-273-8449までどうぞ。</p>
+
+                    </div>
+                    <div class="sns-icon">
+                        <a href="https://city-hakusan.com/shishiku/" target="_blank"><img src="images/top_qr.webp"
+                                alt="ホームページURL"></a>
+                        <a href="https://www.instagram.com/shishikukogen?igsh=eTZuM25udzg2Zmxr" target="_blank"><img
+                                src="images/Instagram.webp" alt="InstagramのURL"></a>
+                        <a href="https://www.facebook.com/share/1BA4dkmYhJ/?mibextid=wwXIfr" target="_blank"><img
+                                src="images/Facebook.webp" alt="FacebookのURL"></a>
+                        <a href="https://x.com/hakusansi_kanko/status/1953755226554741083" target="_blank"><img
+                                src="images/X.webp" alt="XのURL"></a>
+                    </div>
+                </div>
+
+            </div><!--footA-->
+
+
+            <div class="footC">
+                <small>&copy; team Precure. All rights reserved.</small>
+            </div><!--footC-->
+
+        </div><!--container-->
+
+    </footer>
+
+    <a href="#top" class="gotop"><img src="images/top.webp" alt="トップに戻る"></a>
+
+
+</body>
+
+</html>

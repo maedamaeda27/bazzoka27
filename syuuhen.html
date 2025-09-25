@@ -1,0 +1,704 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <!--リンクするな！検索するな！をここに記述-->
+    <meta name="robots" content="nofollow,noindex">
+
+    <!--viewportをここに記述-->
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <!--normalize.cssをここで読み込み-->
+    <link rel="stylesheet" href="css/normalize.css">
+    <!--index.cssをここで読み込み-->
+    <link rel="stylesheet" href="css/syuuhen.css">
+    <!--lightboxをここで読み込み-->
+    <link rel="stylesheet" href="css/lightbox.min.css">
+
+    <!-- Googlefonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kaisei+Decol&family=Raleway:ital,wght@0,100..900;1,100..900&family=Zen+Maru+Gothic&display=swap"
+        rel="stylesheet">
+
+
+
+    <!--fontawesomeをここで読み込み-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"/>
+
+    <!-- faviconここで読み込み -->
+    <link rel="icon" type="images/favicon.ico" href="images/orenzi3.ico">
+
+
+    <!--jQueryをここで読み込み-->
+    <script src="https://code.jquery.com/jquery-2.2.3.min.js"></script>
+
+    <!--ハンバーガーメニューの開閉コードをここに記述　共通--------------------------------------------->
+    <script>
+        $(document).ready(function () {
+            $('#hamburger').on('click', function () {
+                $('#navi').toggleClass('nav-open');
+            });
+        });
+    </script>
+
+
+    <!--lightboxコードをここに記述-->
+    <script src="js/lightbox.min.js"></script>
+
+    <title>獅子吼高原：周辺施設</title>
+
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo-box">
+                <a href="index.html" class="headA"><img src="images/header.webp" alt="獅子吼高原" id="top"></a>
+            </div><!--logo-box-->
+
+            <!-- ハンバーガーメニュー -->
+            <button type="button" class="headC" id="hamburger">
+                <span class="fa fa-bars"></span>
+            </button>
+
+
+            <div id="navi">
+                <ul>
+                    <li><a href="index.html">ホーム</a>
+                        <ul class="dropdown">
+                            <li><a href="index.html#info">お知らせ</a></li>
+                            <li><a href="index.html#gallery">フォトギャラリー</a></li>
+                            <li><a href="index.html#food">グルメスポット</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="sky.html">スカイ獅子吼</a>
+                        <ul class="dropdown">
+                            <li><a href="sky.html#paraglider">パラグライダー</a></li>
+                            <li><a href="sky.html#kogen">高原センター</a></li>
+                            <li><a href="sky.html#cart">カート</a></li>
+                            <li><a href="sky.html#sori">そりゲレンデ</a></li>
+                            <li><a href="sky.html#dogrun">ドッグラン</a></li>
+                            <li><a href="sky.html#gondra">ゴンドラ</a></li>
+                            <li><a href="sky.html#tozan">登山</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="park.html">パーク獅子吼</a>
+                        <ul class="dropdown">
+                            <li><a href="park.html#kouryu">交流エリア</a></li>
+                            <li><a href="park.html#shishi">獅子ワールド館</a></li>
+                            <li><a href="park.html#fureai">ふれあい館</a></li>
+                            <li><a href="park.html#bbq">ＢＢＱ</a></li>
+                            <li><a href="park.html#hiroba">池辺いこいの広場</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#top">周辺施設</a>
+                        <ul class="dropdown">
+                            <li><a href="syuuhen.html#school-1">獅子吼高原<br>パラグライダースクール</a></li>
+                            <li><a href="syuuhen.html#school-2">スカイ高原<br>パラグライダースクール</a></li>
+                            <li><a href="syuuhen.html#kontyuukan">ふれあい昆虫館</a></li>
+                            <li><a href="syuuhen.html#jumoku">樹木公園</a></li>
+                            <li><a href="syuuhen.html#hime">白山比咩神社</a></li>
+                            <li><a href="syuuhen.html#kinkenguu">金剣宮</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="access.html">アクセス</a>
+                        <ul class="dropdown">
+                            <li><a href="access.html#shisetu">施設概要</a></li>
+                            <li><a href="access.html#access">アクセス</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="q_a.html">よくある質問</a>
+                        <ul class="dropdown">
+                            <li><a href="q_a.html#weather">気候・気温</a></li>
+                            <li><a href="q_a.html#facility">施設</a></li>
+                            <li><a href="q_a.html#about-park">パーク獅子吼</a></li>
+                            <li><a href="q_a.html#about-sky">スカイ獅子吼</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div><!--navi-->
+        </div><!--container-->
+    </header>
+
+
+
+    <!--メイン画像-->
+
+    <div class="main-image">
+        <img src="images/kinkenguu_2.jpg" alt="メイン画像">
+        <div class="main-text-box">
+            <h1>風の音、木の香り、五感がうれしい獅子吼時間</h1>
+
+
+        </div>
+    </div>
+    <div class="small-text-box">
+        <h1>風の音、木の香り、五感がうれしい獅子吼時間</h1>
+
+    </div>
+
+    <!-- 
+    <div class="main-info-text">
+        <p>
+            <br>
+        </p>
+    </div> -->
+
+    <!--アイコン-->
+    <section class="icon">
+        <ul class="icon-list">
+            <li>
+                <a href="#school-1"><img src="images/school_1_icon.jpg" alt="獅子吼高原パラグライダースクール" class="icon1"></a>
+                <p>獅子吼高原<br>パラグライダー<br>スクール</p>
+            </li>
+            <li>
+                <a href="#school-2">
+                    <img src="images/school_2_icon.jpg" alt="スカイ獅子吼高原パラグライダースクール" class="icon2"></a>
+                <p>スカイ獅子吼高原<br>パラグライダー<br>スクール</p>
+            </li>
+            <li>
+                <a href="#kontyuukan">
+                    <img src="images/kontyuukan_icon.jpg" alt="石川県ふれあい昆虫館" class="icon3"></a>
+                <p>石川県<br>ふれあい昆虫館</p>
+            </li>
+        </ul>
+
+        <ul class="icon-list">
+
+            <li>
+                <a href="#jumoku">
+                    <img src="images/jumoku_kouen_icon.jpg" alt="石川県樹木公園" class="icon4"></a>
+                <p>石川県樹木公園</p>
+            </li>
+            <li>
+                <a href="#hime">
+                    <img src="images/hime_jinnja_icon.jpg" alt="白山比咩神社" class="icon5"></a>
+                <p>白山比咩神社</p>
+            </li>
+            <li>
+                <a href="#kinkenguu">
+                    <img src="images/kinkenguu_icon.jpg" alt="金剣宮" class="icon6"></a>
+                <p>金剣宮</p>
+            </li>
+        </ul>
+    </section>
+
+
+    <!--パラグライダー紹介-->
+    <section class="section" id="school-1">
+        <div class="container">
+            <div class="image-box">
+                <a href="images/school1_1.jpg" data-lightbox="school-1" data-title="獅子吼高原パラグライダースクール"><img
+                        src="images/school1_1.jpg" alt="獅子吼高原パラグライダースクール" class="box-img"></a>
+            </div>
+            <div class="text-box">
+                <h2>獅子吼高原パラグライダースクール</h2>
+
+                <div class="syuhen-sns-icon">
+                    <a href="https://sisiku.jp/" target="_blank"><img src="images/hp.webp" alt="パラグライダースクールHP"></a>
+                    <a href="https://www.instagram.com/shishiku_paraglider_school/?igsh=NWpzcmM0Z3djNHJl#"
+                        target="_blank"><img src="images/Instagram.webp" alt="パラグライダースクールインスタ"></a>
+                    <a href="https://www.facebook.com/sisikuPGS?mibextid=wwXIfr&rdid=ejPY3RtE7SAEhuuG&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F19nwpaaFoP%2F%3Fmibextid%3DwwXIfr#"
+                        target="_blank"><img src="images/Facebook.webp" alt="パラグライダースクールFB"></a>
+                    <a href="https://www.youtube.com/@%E7%8D%85%E5%AD%90%E5%90%BC%E9%AB%98%E5%8E%9F%E3%83%91%E3%83%A9%E3%82%B0%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%82%B9%E3%82%AF%E3%83%BC"
+                        target="_blank"><img src="images/akabotan.webp" alt="パラグライダースクールyoutube"></a>
+                    <a href="https://x.com/sisikupgs" target="_blank"><img src="images/X.webp" alt="パラグライダースクール X"></a>
+                </div>
+
+                <p>初めてでも安心の、インストラクターと2人乗りフライト<br><br>
+
+                    眼下に手取川の流れと日本海が広がる景色！ 「タンデムフライト体験コース」では、専用開発された安全性の高いグライダーを使用し、インストラクターとフライします。<br>
+
+                    小さなお子様から年齢の高い方まで体力に関係なく手軽に空を楽しめます。 体験は 天候や風に左右されますので飛べなくてもキャンセル料等は一切必要ありません。
+
+                    気が向いたら気楽にご予約ください。<br>上空での記念撮影もできます。そのほか「一日体験コース」や「ライセンス取得コース」もあります。
+                </p>
+            </div>
+
+
+
+
+        </div>
+
+        <div class="table-container">
+            <table>
+                <tr>
+                    <th>開催時間</th>
+                    <td>9:30～16:00（季節により変更）</td>
+                </tr>
+                <tr>
+                    <th>体験内容</th>
+                    <td>パラグライダータンデムフライト（2人乗り）体験</td>
+                </tr>
+                <tr>
+                    <th>受入人数</th>
+                    <td>1名より可</td>
+                </tr>
+                <tr>
+                    <th>所要時間</th>
+                    <td>約1.5～2時間</td>
+                </tr>
+                <tr>
+                    <th>開催場所</th>
+                    <td>獅子吼高原</td>
+                </tr>
+                <tr>
+                    <th>事前予約</th>
+                    <td>要予約</td>
+                </tr>
+                <tr>
+                    <th>住所</th>
+                    <td>石川県白山市八幡72</td>
+                </tr>
+                <tr>
+                    <th>料金</th>
+                    <td>12,000円（別途ゴンドラ料金500円）</td>
+                </tr>
+                <tr>
+                    <th>定休日</th>
+                    <td>冬季（12月～3月）</td>
+                </tr>
+                <tr>
+                    <th>アクセス（車）</th>
+                    <td>白山ICから国道157号線を南へ20分</td>
+                </tr>
+                <tr>
+                    <th>アクセス（公共交通）</th>
+                    <td>北陸鉄道石川線 鶴来駅</td>
+                </tr>
+                <tr>
+                    <th>駐車場</th>
+                    <td>有</td>
+                </tr>
+                <tr>
+                    <th>電話番号</th>
+                    <td>076-273-0658</td>
+                </tr>
+                <tr>
+                    <th>公式WEBサイト</th>
+                    <td><a href="https://sisiku.jp/" target="_blank">獅子吼高原パラグライダースクール</a></td>
+                </tr>
+            </table>
+        </div>
+
+    </section>
+
+    <!--スカイ獅子吼パラグライダースクール-->
+    <section class="section reverse" id="school-2">
+        <div class="container">
+            <div class="image-box">
+                <a href="images/school2_1.jpg" data-lightbox="school-2" data-title="スカイ獅子吼パラグライダースクール"><img
+                        src="images/school2_1.jpg" alt="スカイ獅子吼パラグライダースクール" class="box-img"></a>
+            </div>
+            <div class="text-box">
+                <h2>スカイ獅子吼パラグライダースクール</h2>
+                <div class="syuhen-sns-icon">
+                    <a href="https://skyshishiku.jp/" target="_blank"><img src="images/hp.webp"
+                            alt="スカイパラグライダースクール HP"></a>
+                    <a href="https://www.facebook.com/skyshishiku?mibextid=wwXIfr&rdid=wN31GUqHG2WA46nX&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1SLFZi76pr%2F%3Fmibextid%3DwwXIfr#"
+                        target="_blank"><img src="images/Facebook.webp" alt="スカイパラグライダースクール FB"></a>
+                    <a href="https://www.youtube.com/playlist?list=PL3N78x9SX2bJmQvQMdRaVngxCeU7AuVaZ"
+                        target="_blank"><img src="images/akabotan.webp" alt="スカイパラグライダースクール youtube"></a>
+                </div>
+                <p>
+                    扇状地の風を感じて2人乗り空中散歩<br><br>
+
+                    獅子吼エリアは手取川扇状地、鶴来町後背の山にあります。 上昇気流（サーマル）の発生ポイントがたくさんあるため、
+                    天候や風向きが良好なら1時間ぐらいのソアリングは簡単に楽しめます。<br><br>
+
+                    ☆ライセンス取得コース☆<br>
+                    スクールに入校して、ご自身のグライダーを手に入れれば、数時間の飛行や何十キロもの長距離を飛ぶことも可能です。スカイ獅子吼パラグライダースクールでは、日本パラグライダー協会（JPA）の定めるライセンス課程に沿って講習を行っています。<br><br>
+
+                    ☆タンデム二人乗りコース☆<br>
+                    獅子吼高原山頂600mから、インストラクターと二人乗りパラグライダーで約10～15分程度フライトします。所要時間は、受付・説明・移動・フライト・ランディングまで約1時間程度。手取川の流れる扇状地と日本海を眺め、風を感じて空中散歩をしましょう。
+                </p>
+            </div>
+
+        </div>
+        <div class="table-container">
+            <table>
+                <tr>
+                    <th>開催時間</th>
+                    <td>9:00～18:00（季節により変更あり</td>
+                </tr>
+                <tr>
+                    <th>体験内容</th>
+                    <td>パラグライダータンデム（2人乗り）フライト</td>
+                </tr>
+                <tr>
+                    <th>受入人数</th>
+                    <td>1名より可</td>
+                </tr>
+                <tr>
+                    <th>所要時間</th>
+                    <td>約1時間</td>
+                </tr>
+                <tr>
+                    <th>開催場所</th>
+                    <td>獅子吼高原</td>
+                </tr>
+                <tr>
+                    <th>最少催行人員</th>
+                    <td>1名</td>
+                </tr>
+                <tr>
+                    <th>事前予約</th>
+                    <td>要予約</td>
+                </tr>
+                <tr>
+                    <th>住所</th>
+                    <td>石川県白山市八幡109</td>
+                </tr>
+                <tr>
+                    <th>料金</th>
+                    <td>12,000円別途ゴンドラ料金 大人500円 子供250円）</td>
+                </tr>
+                <tr>
+                    <th>定休日</th>
+                    <td>冬季（12月～3月）</td>
+                </tr>
+                <tr>
+                    <th>アクセス（車）</th>
+                    <td>白山ICから国道157号線を南へ20分</td>
+                </tr>
+                <tr>
+                    <th>アクセス（公共交通）</th>
+                    <td>北陸鉄道石川線 鶴来駅</td>
+                </tr>
+                <tr>
+                    <th>駐車場</th>
+                    <td>有</td>
+                </tr>
+                <tr>
+                    <th>電話番号</th>
+                    <td>076-273-2320</td>
+                </tr>
+                <tr>
+                    <th>公式WEBサイト</th>
+                    <td><a href="https://skyshishiku.jp/" target="_blank">スカイ獅子吼高原パラグライダースクール</a></td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+
+    <!-- 石川県ふれあい昆虫館 -->
+
+    <section class="section" id="kontyuukan">
+        <div class="container">
+            <div class="image-box slideshow">
+                <a href="images/kontyuukan_1.jpg" data-lightbox="kontyuukan" data-title="石川県ふれあい昆虫館1"><img
+                        src="images/kontyuukan_1.jpg" alt="石川県ふれあい昆虫館1" class="slide-img image1"></a>
+                <a href="images/kontyuukan_2.jpg" data-lightbox="kontyuukan" data-title="石川県ふれあい昆虫館2"><img
+                        src="images/kontyuukan_2.jpg" alt="石川県ふれあい昆虫館2" class="slide-img image2"></a>
+                <a href="images/kontyuukan_3.jpg" data-lightbox="kontyuukan" data-title="石川県ふれあい昆虫館3"><img
+                        src="images/kontyuukan_3.jpg" alt="石川県ふれあい昆虫館3" class="slide-img image3"></a>
+                <a href="images/kontyuukan_4.jpg" data-lightbox="kontyuukan" data-title="石川県ふれあい昆虫館4"><img
+                        src="images/kontyuukan_4.jpg" alt="石川県ふれあい昆虫館4" class="slide-img image4"></a>
+            </div>
+            <div class="text-box">
+                <h2>石川県ふれあい昆虫館</h2>
+                <div class="syuhen-sns-icon">
+                    <a href="https://www.furekon.jp/" target="_blank"><img src="images/hp.webp" alt="昆虫館HP"></a>
+                    <a href="https://www.instagram.com/furekon/?igsh=NzEwZTk1Znp6dWU2#" target="_blank"><img
+                            src="images/Instagram.webp" alt="昆虫館インスタ"></a>
+                    <a href="https://www.facebook.com/fureaikontyukan?mibextid=wwXIfr&rdid=gkkVFyuPSSznhNdK&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F16jhSpwgsf%2F%3Fmibextid%3DwwXIfr#"
+                        target="_blank"><img src="images/Facebook.webp" alt="昆虫館FB"></a>
+                    <a href="https://www.youtube.com/@kuwakichi" target="_blank"><img src="images/akabotan.webp"
+                            alt="昆虫館youtube"></a>
+                    <a href="https://x.com/furekonofficial" target="_blank"><img src="images/X.webp" alt="昆虫館 X"></a>
+                </div>
+                <p>千匹の蝶が舞う園やユニークな企画展が大好評<br><br>
+                    白山比咩神社にほど近く、獅子吼高原の麓にある、日本海側で初の本格的な昆虫館。世界中の昆虫が多数展示されていて、子供たちが大好きな昆虫の生態を間近で観察することができます。<br>
+                    常夏の「チョウの園」には千匹ものチョウが飛び交っています。また、「石川県の昆虫」「世界の昆虫」などの展示コーナーや、生きたままの昆虫を見ることができる「むしむしハウス」など、見たこともない昆虫たちでいっぱいです。季節に合わせたユニークな企画展も大好評！<br><br>
+
+                    住所：石川県白山市八幡町３
+
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!--石川県樹木公園-->
+    <section class="section reverse" id="jumoku">
+        <div class="container">
+            <div class="image-box slideshow">
+                <a href="images/jumoku_kouen_1.jpg" data-lightbox="jumoku" data-title="樹木公園1"><img
+                        src="images/jumoku_kouen_1.jpg" alt="樹木公園1" class="slide-img image1"></a>
+                <a href="images/jumoku_kouen_2.jpg" data-lightbox="jumoku" data-title="樹木公園2"><img
+                        src="images/jumoku_kouen_2.jpg" alt="樹木公園2" class="slide-img image2"></a>
+                <a href="images/jumoku_kouen_3.jpg" data-lightbox="jumoku" data-title="樹木公園3"><img
+                        src="images/jumoku_kouen_3.jpg" alt="樹木公園3" class="slide-img image3"></a>
+                <a href="images/jumoku_kouen_4.jpg" data-lightbox="jumoku" data-title="樹木公園4"><img
+                        src="images/jumoku_kouen_4.jpg" alt="樹木公園4" class="slide-img image4"></a>
+                <a href="images/jumoku_kouen_5.jpg" data-lightbox="jumoku" data-title="樹木公園4"><img
+                        src="images/jumoku_kouen_5.jpg" alt="樹木公園4" class="slide-img image4"></a>
+                <a href="images/jumoku_kouen_6.jpg" data-lightbox="jumoku" data-title="樹木公園4"><img
+                        src="images/jumoku_kouen_6.jpg" alt="樹木公園4" class="slide-img image4"></a>
+                <a href="images/jumoku_kouen_7.jpg" data-lightbox="jumoku" data-title="樹木公園4"><img
+                        src="images/jumoku_kouen_7.jpg" alt="樹木公園4" class="slide-img image4"></a>
+            </div>
+            <div class="text-box">
+                <h2>石川県樹木公園</h2>
+                <div class="syuhen-sns-icon">
+                    <a href="https://www.urara-hakusanbito.com/spot/detail_1162.html" target="_blank"><img
+                            src="images/hp.webp" alt="樹木公園 HP"></a>
+                </div>
+                <p>桜をはじめ様々な樹木が観賞できる<br><br>
+                    石川県林業試験場内にある公園で、広大な敷地には県を代表する様々な樹木が植えられています。<br>
+                    中でもおよそ130種・900本もある桜は見ごたえ充分。<br>
+                    また、園内には林業展示館や日本庭園、芝生広場などがあり、紅葉や森林浴など、
+                    四季折々の楽しみ方ができる憩いの場としても広く親しまれています。<br>
+                    特に桜の季節は、金沢市周辺の桜が見ごろを過ぎた後（4月中旬から４月下旬に）も
+                    様々な種類の桜が見ごろを迎えますので、桜を長く楽しむことができます。<br><br>
+
+                    住所：石川県白山市三宮町ホ1
+
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!--白山比咩神社-->
+    <section class="section" id="hime">
+        <div class="container">
+            <div class="image-box slideshow">
+                <a href="images/hime_jinnja_1.jpg" data-lightbox="jinnja" data-title="白山比咩神社"><img
+                        src="images/hime_jinnja_1.jpg" alt="白山比咩神社1" class="slide-img image1"></a>
+                <a href="images/hime_jinnja_2.jpg" data-lightbox="jinnja" data-title="白山比咩神社2"><img
+                        src="images/hime_jinnja_2.jpg" alt="白山比咩神社2" class="slide-img image2"></a>
+                <a href="images/hime_jinnja_3.jpg" data-lightbox="jinnja" data-title="白山比咩神社3"><img
+                        src="images/hime_jinnja_3.jpg" alt="白山比咩神社3" class="slide-img image3"></a>
+                <a href="images/hime_jinnja_4.jpg" data-lightbox="jinnja" data-title="白山比咩神社4"><img
+                        src="images/hime_jinnja_4.jpg" alt="白山比咩神社4" class="slide-img image4"></a>
+            </div>
+            <div class="text-box">
+                <h2>白山比咩神社</h2>
+                <div class="syuhen-sns-icon">
+                    <a href="https://www.shirayama.or.jp/" target="_blank"><img src="images/hp.webp"
+                            alt="白山比咩神社 HP"></a>
+                    <a href="https://www.instagram.com/hakusanhongu?igsh=eWVzaG43dTBueWpt" target="_blank"><img
+                            src="images/Instagram.webp" alt="白山比咩神社 インスタ"></a>
+                </div>
+
+
+                <p>全国に３千社もある白山神社の総本宮<br><br>
+                    日本三名山の一つに数えられる白山（はくさん）は
+                    「白き神々の座」として古くから都人たちの
+                    あこがれの山でした。<br>その白山を神体山とする白山比咩神社は
+                    全国に約３千社もある白山神社の総本宮で
+                    地元では「しらやまさん」とよばれ親しまれています。<br>
+                    御祭神・白山比咩大神（しらやまひめのおおかみ）は、またの名を菊理媛神（くくりひめのかみ）といい
+                    ご縁を「くくる」神といわれます。<br>
+                    樹齢千年といわれる杉やあすなろがそびえる表参道や境内には<br>
+                    荘厳な雰囲気がただよいます。毎月１日は「おついたちまいり」の参拝者でにぎわいます。<br>
+                    また宝物館には重要文化財をはじめ多くの文化財が保存されています。<br><br>
+
+                    住所：石川県白山市三宮町ニ 二１０５-１
+
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!--金剣宮-->
+    <section class="section reverse" id="kinkenguu">
+        <div class="container">
+            <div class="image-box slideshow">
+                <a href="images/kinkenguu_1.jpg" data-lightbox="kinkenguu" data-title="金剣宮"><img
+                        src="images/kinkenguu_1.jpg" alt="金剣宮1" class="slide-img image1"></a>
+                <a href="images/kinkenguu_2.jpg" data-lightbox="kinkenguu" data-title="金剣宮2"><img
+                        src="images/kinkenguu_2.jpg" alt="金剣宮2" class="slide-img image2"></a>
+                <a href="images/kinkenguu_3.jpg" data-lightbox="kinkenguu" data-title="金剣宮3"><img
+                        src="images/kinkenguu_3.jpg" alt="金剣宮3" class="slide-img image3"></a>
+                <a href="images/kinkenguu_4.jpg" data-lightbox="kinkenguu" data-title="金剣宮4"><img
+                        src="images/kinkenguu_4.jpg" alt="金剣宮4" class="slide-img image4"></a>
+            </div>
+            <div class="text-box">
+                <h2>金剣宮</h2>
+                <div class="syuhen-sns-icon">
+                    <a href="https://www.ishikawa-jinjacho.or.jp/shrine/j0899/" target="_blank"><img
+                            src="images/hp.webp" alt="金剣宮 HP"></a>
+                </div>
+                <p>記録や口伝が豊富な鶴来の氏神様<br><br>
+                    紀元前95年に創建されたと伝わる古社で
+                    古くは劔宮（つるぎのみや）と呼ばれ、鶴来（つるぎ）という
+                    地名の由来となっているといわれます。<br>古来、白山七社の
+                    一つに数えられ「白山第一王子」とも称されます。<br>
+                    源平合戦の折には、木曽義仲が大勝を奉謝したり
+                    奥州へ向かう源義経が参拝したりと、記録や口伝も豊富です。<br>
+                    毎年10月上旬には「ほうらい祭り」が行われ、
+                    高さ５ｍほどの造り物や獅子舞が、鶴来の街を練り歩きます。<br><br>
+                    住所：石川県白山市鶴来日詰町巳１１８
+
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!--ギャラリー-->
+    <div class="gallery">
+        <ul class="carousel">
+            <a href="images/hime_jinnja_1.jpg" data-lightbox="gallery" data-title="白山比咩神社">
+                <li class="item"><img src="images/hime_jinnja_1.jpg" alt="メイン画像１"></li>
+            </a>
+            <a href="images/kouen.JPG" data-lightbox="gallery" data-title="樹木公園">
+                <li class="item"><img src="images/kouen.JPG" alt="メイン画像２"></li>
+            </a>
+            <a href="images/kontyuukan_1.jpg" data-lightbox="gallery" data-title="昆虫館">
+                <li class="item"><img src="images/kontyuukan_1.jpg" alt="メイン画像３"></li>
+            </a>
+            <a href="images/kinkenguu_1.jpg" data-lightbox="gallery" data-title="金剣宮">
+                <li class="item"><img src="images/kinkenguu_1.jpg" alt="メイン画像４"></li>
+            </a>
+            <a href="images/osikatu.jpg" data-lightbox="gallery" data-title="推し活">
+                <li class="item"><img src="images/osikatu.jpg" alt="メイン画像１"></li>
+            </a>
+            <a href="images/school1_1.jpg" data-lightbox="gallery" data-title="スクール1">
+                <li class="item"><img src="images/school1_1.jpg" alt="メイン画像１"></li>
+            </a>
+            <a href="images/osikatu2.jpeg" data-lightbox="gallery" data-title="推し活2">
+                <li class="item"><img src="images/osikatu2.jpeg" alt="メイン画像２"></li>
+            </a>
+            <a href="images/hime_jinnja_3.jpg" data-lightbox="gallery" data-title="白山比咩神社">
+                <li class="item"><img src="images/hime_jinnja_3.jpg" alt="メイン画像３"></li>
+            </a>
+            <a href="images/kouen.JPG" data-lightbox="gallery" data-title="kouen">
+                <li class="item"><img src="images/kouen.jpg" alt="メイン画像４"></li>
+            </a>
+            <a href="images/school2_1.jpg" data-lightbox="gallery" data-title="スクール2">
+                <li class="item"><img src="images/school2_1.jpg" alt="メイン画像１"></li>
+            </a>
+        </ul>
+    </div><!--gallery-->
+
+    <!--フッター-->
+
+    <footer>
+        <div class="footer-container">
+
+
+            <div class="footB">
+                <div class="footB_menu">
+                    <h3><a href="index.html">ホーム</a></h3>
+                    <ul>
+                        <li><a href="index.html#info">お知らせ</a></li>
+                        <li><a href="index.html#gallery">フォトギャラリー</a></li>
+                        <li><a href="index.html#food">グルメスポット</a></li>
+
+                    </ul>
+
+                </div><!--footB_menu-->
+
+
+
+                <div class="footB_menu">
+                    <h3><a href="sky.html">スカイ獅子吼</a></h3>
+                    <ul>
+                        <li><a href="sky.html#paraglider">パラグライダー</a></li>
+                        <li><a href="sky.html#kougen">高原センター</a></li>
+                        <li><a href="sky.html#cart">カート</a></li>
+                        <li><a href="sky.html#sori">そりゲレンデ</a></li>
+                        <li><a href="sky.html#dogrun">ドッグラン</a></li>
+                        <li><a href="sky.html#gondra">ゴンドラ</a></li>
+                        <li><a href="sky.html#tozan">登山</a></li>
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="park.html">パーク獅子吼</a></h3>
+                    <ul>
+                        <li><a href="park.html#kouryu">交流エリア</a></li>
+                        <li><a href="park.html#shishi">獅子ワールド館</a></li>
+                        <li><a href="park.html#fureai">ふれあい館</a></li>
+                        <li><a href="park.html#bbq">BBQ</a></li>
+                        <li><a href="park.html#hiroba">池辺いこいの広場</a></li>
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="#top">周辺施設</a></h3>
+                    <ul>
+                        <li><a href="#school-1">獅子吼高原<br>パラグライダー<br>スクール</a></li>
+                        <li><a href="#school-2">スカイ獅子吼<br>パラグライダー<br>スクール</a></li>
+                        <li><a href="#kontyuukan">ふれあい昆虫館</a></li>
+                        <li><a href="#jumoku">樹木公園</a></li>
+                        <li><a href="#hime">白山比咩神社</a></li>
+                        <li><a href="#kinkenguu">金剣宮</a></li>
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="access.html">アクセス</a></h3>
+                    <ul>
+                        <li><a href="access.html#shisetu">施設概要</a></li>
+                        <li><a href="access.html#access">アクセス</a></li>
+
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="q_a.html">よくある質問</a></h3>
+                    <ul>
+                        <li><a href="q_a.html#weather">気候・気温</a></li>
+                        <li><a href="q_a.html#facility">施設</a></li>
+                        <li><a href="q_a.html#about-park">パーク獅子吼</a></li>
+                        <li><a href="q_a.html#about-sky">スカイ獅子吼</a></li>
+
+                    </ul>
+                </div><!--footB_menu-->
+
+
+            </div><!--footB-->
+
+            <div class="footA">
+                <img src="images/logo.webp" alt="獅子吼高LOGOO">
+
+                <div class="footer-right">
+                    <div class="footer-text">
+                        <h2>獅子吼高原</h2>
+                        <p>〒920-2113 石川県白山市八幡町リ１１０番地<br>
+                            <a href="https://city-hakusan.com/shishiku/">https://city-hakusan.com/shishiku/</a>
+                        </p>
+                        <p>ゴンドラに関するお問い合わせは076-272-0600まで、<br>
+                            獅子ワールド館やその他のパーク獅子吼スカイ獅子吼エリアの園地に<br>関するお問い合わせは076-273-8449までどうぞ。</p>
+
+                    </div>
+                    <div class="sns-icon">
+                        <a href="https://city-hakusan.com/shishiku/" target="_blank"><img src="images/top_qr.webp"
+                                alt="ホームページURL"></a>
+                        <a href="https://www.instagram.com/shishikukogen?igsh=eTZuM25udzg2Zmxr" target="_blank"><img
+                                src="images/Instagram.webp" alt="InstagramのURL"></a>
+                        <a href="https://www.facebook.com/share/1BA4dkmYhJ/?mibextid=wwXIfr" target="_blank"><img
+                                src="images/Facebook.webp" alt="FacebookのURL"></a>
+                        <a href="https://x.com/furekonofficial" target="_blank"><img src="images/X.webp"
+                                alt="XのURL"></a>
+                    </div>
+                </div>
+
+            </div><!--footA-->
+
+
+            <div class="footC">
+                <small>&copy; team Precure. All rights reserved.</small>
+            </div><!--footC-->
+
+        </div><!--container-->
+
+    </footer>
+
+    <a href="#top" class="gotop"><img src="images/top.webp" alt="トップに戻る"></a>
+
+
+</body>
+
+</html>

@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <!--リンクするな！検索するな！をここに記述-->
+  <meta name="robots" content="nofollow,noindex">
+  <!--viewportをここに記述-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!--normalize.cssをここで読み込み-->
+  <link rel="stylesheet" href="css/normalize.css">
+
+  <link rel="stylesheet" href="css/q_a.css">
+  <!-- Googlefonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kaisei+Decol&family=Raleway:ital,wght@0,100..900;1,100..900&family=Zen+Maru+Gothic&display=swap"
+    rel="stylesheet">
+
+  <!--fontawesomeをここで読み込み-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- faviconここで読み込み -->
+  <link rel="icon" type="images/favicon.ico" href="images/kiiro3.ico">
+
+  <!--jQueryをここで読み込み-->
+  <script src="https://code.jquery.com/jquery-2.2.3.min.js"></script>
+
+  <!--ハンバーガーメニューの開閉コードをここに記述　共通--------------------------------------------->
+  <script>
+    $(document).ready(function () {
+      $('#hamburger').on('click', function () {
+        $('#navi').toggleClass('nav-open');
+      });
+    });
+  </script>
+
+
+
+
+  <title>獅子吼高原：よくある質問</title>
+
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <div class="logo-box">
+        <a href="index.html" class="headA"><img src="images/header.webp" alt="獅子吼高原" id="top"></a>
+      </div><!--logo-box-->
+
+      <!-- ハンバーガーメニュー -->
+      <button type="button" class="headC" id="hamburger">
+        <span class="fa fa-bars"></span>
+      </button>
+
+
+      <div id="navi">
+        <ul>
+          <li><a href="index.html">ホーム</a>
+            <ul class="dropdown">
+              <li><a href="index.html#info">お知らせ</a></li>
+              <li><a href="index.html#gallery">フォトギャラリー</a></li>
+              <li><a href="index.html#food">グルメスポット</a></li>
+            </ul>
+          </li>
+          <li><a href="sky.html">スカイ獅子吼</a>
+            <ul class="dropdown">
+              <li><a href="sky.html#paraglider">パラグライダー</a></li>
+              <li><a href="sky.html#kougen">高原センター</a></li>
+              <li><a href="sky.html#cart">カート</a></li>
+              <li><a href="sky.html#sori">そりゲレンデ</a></li>
+              <li><a href="sky.html#dogrun">ドッグラン</a></li>
+              <li><a href="sky.html#gondra">ゴンドラ</a></li>
+              <li><a href="sky.html#tozan">登山</a></li>
+            </ul>
+          </li>
+          <li><a href="park.html">パーク獅子吼</a>
+            <ul class="dropdown">
+              <li><a href="park.html#kouryu">交流エリア</a></li>
+              <li><a href="park.html#shishi">獅子ワールド館</a></li>
+              <li><a href="park.html#fureai">ふれあい館</a></li>
+              <li><a href="park.html#bbq">ＢＢＱ</a></li>
+              <li><a href="park.html#hiroba">池辺いこいの広場</a></li>
+            </ul>
+          </li>
+          <li><a href="syuuhen.html">周辺施設</a>
+            <ul class="dropdown">
+              <li><a href="syuuhen.html#school-1">獅子吼高原<br>パラグライダースクール</a></li>
+              <li><a href="syuuhen.html#school-2">スカイ高原<br>パラグライダースクール</a></li>
+              <li><a href="syuuhen.html#kontyuukan">ふれあい昆虫館</a></li>
+              <li><a href="syuuhen.html#jumoku">樹木公園</a></li>
+              <li><a href="syuuhen.html#hime">白山比咩神社</a></li>
+              <li><a href="syuuhen.html#kinkenguu">金剣宮</a></li>
+            </ul>
+          </li>
+          <li><a href="access.html">アクセス</a>
+            <ul class="dropdown">
+              <li><a href="access.html#shisetu">施設概要</a></li>
+              <li><a href="access.html#access">アクセス</a></li>
+            </ul>
+          </li>
+          <li><a href="#top" class="active">よくある質問</a>
+            <ul class="dropdown">
+              <li><a href="#weather">気候・気温</a></li>
+              <li><a href="#facility">施設</a></li>
+              <li><a href="#about-park">パーク獅子吼</a></li>
+              <li><a href="#about-sky">スカイ獅子吼</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div><!--navi-->
+    </div><!--container-->
+  </header>
+
+
+
+  <div class="q-a-body">
+    <h1>よくある質問</h1>
+
+    <!-- ▼ カテゴリ1気候・気温について4個 ------------------------------------------------------------------>
+
+    <h2 class="q-h2" id="weather">気候・気温について</h2>
+    <details>
+      <summary>Q:獅子吼高原の気候は？</summary>
+      <p>A:春先の獅子吼高原はまだまだ肌寒い日がありますので一枚羽織るものをお持ち下さい。<br>
+        梅雨明けとともに志賀高原も夏を迎えますが、夏も爽やかです。<br>
+        日中日向では日差しも強く、気温もそこそこに上昇しますが、都会のような蒸し暑さを感じるようなことはありません。<br>
+        夏でも朝晩、標高の高い個所では半袖では寒く感じる場合がありますのでやはり薄手の羽織るものがあるとよいでしょう。8月も後半になると秋風が感じられ、9月下旬より2000mを超える山々から紅葉が始まります。<br>
+        1500m付近の紅葉見ごろは例年10月中旬前後となります。<a href=""></a>
+        気象情報は<a
+          href="https://www.facebook.com/people/%E7%8D%85%E5%AD%90%E5%90%BC%E9%AB%98%E5%8E%9F/100076303155375/#" target="_blank">こちら(Facebook)</a>でチェックが可能です。
+      </p>
+    </details>
+
+
+    <details>
+      <summary>Q:山歩きシーズンはいつ頃ですか？</summary>
+      <p>A:残雪状況にもよりますが5月の連休では残念ながらまだほとんどのコースは雪の下です。
+        各遊歩道が歩けるようになるのは5月中旬以降です。
+        標高の高い個所では6月でも雪が残る場合がありますのでお出掛け前に一度お問合せ下さい。</p>
+    </details>
+
+    <details>
+      <summary>Q:花の開花情報を知りたい。</summary>
+      <p>A:花の開花情報はスカイ獅子吼高原センターまでお問い合わせください。<br>
+        電話番号 TEL: 076-273-8449</p>
+    </details>
+
+    <details>
+      <summary>Q:紅葉の見ごろはいつですか？</summary>
+      <p>A:例年、10月中旬〜下旬頃がシーズンです。
+        道中では黄色く色づいたカラ松の並木や、広葉樹の色鮮やかな紅葉が楽しめます。</p>
+    </details>
+
+
+
+    <!-- ▼ カテゴリ2施設について ６個------------------------------------------------------------------>
+
+    <h2 class="q-h2" id="facility">施設について</h2>
+    <details>
+      <summary>Q:駐車場について</summary>
+      <p>A:ゴンドラの麓付近に2か所と、もく遊りん付近に1か所、造り物の館付近に1か所ございます。
+        いずれも無料です。</p>
+    </details>
+
+    <details>
+      <summary>Q:ペットは連れて入れますか？</summary>
+      <p>A:スカイ獅子吼エリアにドッグランをご用意しておりますので、ワンちゃんは連れて入れます。<br>
+        フンの始末、リードを各自でお願いいたします。<br>
+        介助犬以外室内へはご遠慮願っています。</p>
+    </details>
+
+    <details>
+      <summary>Q:授乳室、おむつ替えコーナーはありますか？</summary>
+      <p>A:7★Cafe（ナナホシ カフェ）の横に赤ちゃん連れでも安心してオムツ替えや授乳をするスペースがあります。。</p>
+    </details>
+
+    <details>
+      <summary>Q:お弁当の持ち込みは可能ですか？また、お弁当を食べる場所はありますか？</summary>
+      <p>A:室内休憩所や屋外でも可能です。ごみの持ち帰りにご協力ください。</p>
+    </details>
+
+    <details>
+      <summary>Q:入園団体割引はありますか？</summary>
+      <p>A:20名様以上でゴンドラ料金が100円引きとなります。</p>
+    </details>
+
+    <details>
+      <summary>Q:クレジットカードは使用可能ですか？</summary>
+      <p>A:はい、クレジットカードと電子マネーが使用可能です。<br>
+        使用可能なクレジットカードはVISA、Mastercard、JCB、AMERICAN EXPRESS、Diners Club、DISCOVERです。<br>
+        使用可能な電子マネーはApple Pay、iD、QUICPay、Kitaca、Suica、PASMO、TOICA、manaca、ICOCA、SUGOCA、nimoca、はやかけんです。</p>
+    </details>
+
+
+    <!-- ▼ カテゴリ3パーク獅子吼について4個 ------------------------------------------------------------------>
+    <h2 class="q-h2" id="about-park">パーク獅子吼について</h2>
+    <details>
+      <summary>Q:バーベキュー場の貸し切りはできますか？</summary>
+      <p>A:可能です。事前のご予約をお願いいたします。6人掛けのテーブルが10卓ございます。</p>
+    </details>
+
+    <details>
+      <summary>Q:雨の日でもバーベキューできますか？</summary>
+      <p>A:屋根つきのBBQ場なので、雲行きが怪しくなっても心配無用でBBQが楽しめます。</p>
+    </details>
+
+    <details>
+      <summary>Q:池辺いこいの広場に持ち込めないものは何ですか?</summary>
+      <p>A:ボール(弾むもの・硬いもの)、ペット(お預かり所をご利用ください。
+        また盲導犬、介助犬はOKです)、ラジコン・ドローン、ロールがついているもの(ベビーカー・車いすはOK)は園内持ち込みをご遠慮いただいております。<br>
+        また野球、サッカー、バレーボール等や乗り物での自走をお断りしております。<br>
+        なお、幼児のお子様が扱う小さなボールは、弾まない、硬くないボールのみご本人様と保護者の方のご使用を許可しております。<br>(2メートル以内の短い距離で軽く転がす程度)<br>
+        開園中はスタッフが巡回しておりますので、万一持ち込みや危険行為があった場合、ご注意、回収をさせていただきますのでご了承ください。
+      </p>
+    </details>
+
+    <details>
+      <summary>Q:開催されるイベント情報が知りたい。</summary>
+      <p>A:Webサイトのお知らせや、Facebookをご確認ください。</p>
+    </details>
+
+    <!-- ▼ カテゴリ4スカイ獅子吼について4個 ------------------------------------------------------------------>
+    <h2 class="q-h2" id="about-sky">スカイ獅子吼について</h2>
+    <details>
+      <summary>Q:パラグライダーに乗りたい。</summary>
+      <p>A:獅子吼高原は日本海からのいい風が吹き、パラグライダーに最適の条件を備えています。 <br>どなたでも観光用のタンデムフライト（インストラクターと2人乗り）が体験できますので、パラグライダースクールにお申込みください。
+      </p>
+    </details>
+
+    <details>
+      <summary>Q:ゴンドラには赤ちゃんも乗れますか？</summary>
+      <p>A:可能です。小人（3才以上12才未満）からゴンドラ乗車料金が発生します。</p>
+    </details>
+
+    <details>
+      <summary>Q:ゴンドラは片道何分くらいですか？</summary>
+      <p>A:約５分ほどです。
+      </p>
+    </details>
+
+    <details>
+      <summary>Q:山菜狩りはできますか？</summary>
+      <p>A:獅子吼高原の山は地元の共有山林となっとなっており、入山権のない一般の方の山菜採り等は禁止されています。<br>
+        （ネマガリ竹のシーズンはご宿泊客のみ宿泊施設の案内による山菜採りが許可されています。）<br>
+        また動植物の捕獲・採取はかたく禁じられています。</p>
+    </details>
+  </div>
+
+  <footer>
+    <div class="container">
+
+
+      <div class="footB">
+        <div class="footB_menu">
+          <h3><a href="index.html">ホーム</a></h3>
+          <ul>
+            <li><a href="index.html#info">お知らせ</a></li>
+            <li><a href="index.html#gallery">フォトギャラリー</a></li>
+            <li><a href="index.html#food">グルメスポット</a></li>
+
+          </ul>
+
+        </div><!--footB_menu-->
+
+
+
+        <div class="footB_menu">
+          <h3><a href="sky.html">スカイ獅子吼</a></h3>
+          <ul>
+            <li><a href="sky.html#paraglider">パラグライダー</a></li>
+            <li><a href="sky.html#kougen">高原センター</a></li>
+            <li><a href="sky.html#cart">カート</a></li>
+            <li><a href="sky.html#sori">そりゲレンデ</a></li>
+            <li><a href="sky.html#dogrun">ドッグラン</a></li>
+            <li><a href="sky.html#gondra">ゴンドラ</a></li>
+            <li><a href="sky.html#tozan">登山</a></li>
+          </ul>
+        </div><!--footB_menu-->
+
+        <div class="footB_menu">
+          <h3><a href="park.html">パーク獅子吼</a></h3>
+          <ul>
+            <li><a href="park.html#kouryu">交流エリア</a></li>
+            <li><a href="park.html#shishi">獅子ワールド館</a></li>
+            <li><a href="park.html#fureai">ふれあい館</a></li>
+            <li><a href="park.html#bbq">ＢＢＱ</a></li>
+            <li><a href="park.html#hiroba">池辺いこいの広場</a></li>
+          </ul>
+        </div><!--footB_menu-->
+
+        <div class="footB_menu">
+          <h3><a href="syuuhen.html">周辺施設</a></h3>
+          <ul>
+            <li><a href="syuuhen.html#school-1">獅子吼高原<br>パラグライダー<br>スクール</a></li>
+            <li><a href="syuuhen.html#school-2">スカイ獅子吼<br>パラグライダー<br>スクール</a></li>
+            <li><a href="syuuhen.html#kontyuukan">ふれあい昆虫館</a></li>
+            <li><a href="syuuhen.html#jumoku">樹木公園</a></li>
+            <li><a href="syuuhen.html#hime">白山比咩神社</a></li>
+            <li><a href="syuuhen.html#kinkenguu">金剣宮</a></li>
+          </ul>
+        </div><!--footB_menu-->
+
+        <div class="footB_menu">
+          <h3><a href="access.html">アクセス</a></h3>
+          <ul>
+            <li><a href="access.html#shisetu">施設概要</a></li>
+            <li><a href="access.html#access">アクセス</a></li>
+
+          </ul>
+        </div><!--footB_menu-->
+
+        <div class="footB_menu">
+          <h3><a href="#navi">よくある質問</a></h3>
+          <ul>
+            <li><a href="#weather">気候・気温</a></li>
+            <li><a href="#facility">施設</a></li>
+            <li><a href="#about-park">パーク獅子吼</a></li>
+            <li><a href="#about-sky">スカイ獅子吼</a></li>
+
+          </ul>
+        </div><!--footB_menu-->
+
+
+      </div><!--footB-->
+
+      <div class="footA">
+        <img src="images/logo.webp" alt="獅子吼高LOGOO">
+
+        <div class="footer-right">
+          <div class="footer-text">
+            <h2 class="footer-h2">獅子吼高原</h2>
+            <p>〒920-2113 石川県白山市八幡町リ１１０番地<br>
+              <a href="https://city-hakusan.com/shishiku/" target="_blank">https://city-hakusan.com/shishiku/</a>
+            </p>
+            <p>ゴンドラに関するお問い合わせは076-272-0600まで、<br>
+              獅子ワールド館やその他のパーク獅子吼スカイ獅子吼エリアの園地に<br>関するお問い合わせは076-273-8449までどうぞ。</p>
+
+          </div>
+          <div class="sns-icon">
+            <a href="https://city-hakusan.com/shishiku/" target="_blank"><img src="images/top_qr.webp"
+                alt="ホームページURL"></a>
+            <a href="https://www.instagram.com/shishikukogen?igsh=eTZuM25udzg2Zmxr" target="_blank"><img
+                src="images/Instagram.webp" alt="InstagramのURL"></a>
+            <a href="https://www.facebook.com/share/1BA4dkmYhJ/?mibextid=wwXIfr" target="_blank"><img
+                src="images/Facebook.webp" alt="FacebookのURL"></a>
+            <a href="https://x.com/hakusansi_kanko/status/1953755226554741083" target="_blank"><img src="images/X.webp"
+                alt="XのURL"></a>
+          </div>
+        </div>
+
+      </div><!--footA-->
+
+
+      <div class="footC">
+        <small>&copy; team Precure. All rights reserved.</small>
+      </div><!--footC-->
+
+    </div><!--container-->
+
+  </footer>
+
+  <a href="#top" class="gotop"><img src="images/top.webp" alt="トップに戻る"></a>
+
+
+
+  <!-- ▼ JavaScript（アコーディオン処理） ------------------------------------------------------------------>
+  <script>
+    const allDetails = document.querySelectorAll("details");
+
+    allDetails.forEach((targetDetail) => {
+      targetDetail.addEventListener("toggle", () => {
+        if (targetDetail.open) {
+          allDetails.forEach((detail) => {
+            if (detail !== targetDetail) {
+              detail.removeAttribute("open");
+            }
+          });
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

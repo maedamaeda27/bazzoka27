@@ -1,0 +1,349 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <!--リンクするな！検索するな！をここに記述-->
+    <meta name="robots" content="nofollow,noindex">
+
+    <!--viewportをここに記述-->
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <!--normalize.cssをここで読み込み-->
+    <link rel="stylesheet" href="css/normalize.css">
+    <!--index.cssをここで読み込み-->
+    <link rel="stylesheet" href="css/access.css">
+
+    <link rel="stylesheet" href="css/lightbox.min.css">
+
+    <!-- Googlefonts -->
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+HU:wght@100..400&display=swap" rel="stylesheet"> -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&family=Kiwi+Maru&family=Playwrite+HU:wght@100..400&family=WDXL+Lubrifont+TC&family=Zen+Maru+Gothic&display=swap"
+        rel="stylesheet">
+
+    <!--fontawesomeをここで読み込み-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- faviconここで読み込み -->
+    <link rel="icon" type="images/favicon.ico" href="images/pinku6.ico">
+
+    <!--jQueryをここで読み込み-->
+    <script src="https://code.jquery.com/jquery-2.2.3.min.js"></script>
+
+    <!--ハンバーガーメニューの開閉コードをここに記述　共通--------------------------------------------->
+    <script>
+        $(document).ready(function () {
+            $('#hamburger').on('click', function () {
+                $('#navi').toggleClass('nav-open');
+            });
+        });
+    </script>
+
+    <!--lightboxコードをここに記述-->
+    <script src="js/lightbox.min.js"></script>
+
+
+    <!--メインイメージスクロールコードをここに記述-->
+    <script>
+
+        $(window).scroll(function () {
+            let scrollPosition = $(window).scrollTop();
+
+            // 表示する画像のインデックスを決定
+            let index = 0;
+            if (scrollPosition < 50) {
+                index = 0;
+            } else if (scrollPosition < 200) {
+                index = 1;
+            } else {
+                index = 2;
+            }
+
+            // 左側の画像を切り替え
+            $('.left-image').removeClass('show').addClass('hide');
+            $('.left-image').eq(index).removeClass('hide').addClass('show');
+
+            // 右側の画像を切り替え
+            $('.right-image').removeClass('show').addClass('hide');
+            $('.right-image').eq(index).removeClass('hide').addClass('show');
+        });
+
+    </script>
+
+
+    <title>獅子吼高原：アクセス</title>
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="logo-box">
+                <a href="index.html" class="headA"><img src="images/header.webp" alt="獅子吼高原" id="top"></a>
+            </div><!--logo-box-->
+
+            <!-- ハンバーガーメニュー -->
+            <button type="button" class="headC" id="hamburger">
+                <span class="fa fa-bars"></span>
+            </button>
+
+
+            <div id="navi">
+                <ul>
+                    <li><a href="index.html">ホーム</a>
+                        <ul class="dropdown">
+                            <li><a href="index.html#info">お知らせ</a></li>
+                            <li><a href="index.html#gallery">フォトギャラリー</a></li>
+                            <li><a href="index.html#food">グルメスポット</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="sky.html">スカイ獅子吼</a>
+                        <ul class="dropdown">
+                            <li><a href="sky.html#paraglider">パラグライダー</a></li>
+                            <li><a href="sky.html#kougen">高原センター</a></li>
+                            <li><a href="sky.html#cart">カート</a></li>
+                            <li><a href="sky.html#sori">そりゲレンデ</a></li>
+                            <li><a href="sky.html#dogrun">ドッグラン</a></li>
+                            <li><a href="sky.html#gondra">ゴンドラ</a></li>
+                            <li><a href="sky.html#tozan">登山</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="park.html">パーク獅子吼</a>
+                        <ul class="dropdown">
+                            <li><a href="park.html#kouryu">交流エリア</a></li>
+                            <li><a href="park.html#shishi">獅子ワールド館</a></li>
+                            <li><a href="park.html#fureai">ふれあい館</a></li>
+                            <li><a href="park.html#bbq">ＢＢＱ</a></li>
+                            <li><a href="park.html#hiroba">池辺いこいの広場</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="syuuhen.html">周辺施設</a>
+                        <ul class="dropdown">
+                            <li><a href="syuuhen.html#school-1">獅子吼高原<br>パラグライダースクール</a></li>
+                            <li><a href="syuuhen.html#school-2">スカイ高原<br>パラグライダースクール</a></li>
+                            <li><a href="syuuhen.html#kontyuukan">ふれあい昆虫館</a></li>
+                            <li><a href="syuuhen.html#jumoku">樹木公園</a></li>
+                            <li><a href="syuuhen.html#hime">白山比咩神社</a></li>
+                            <li><a href="syuuhen.html#kinkenguu">金剣宮</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#top" class="active">アクセス</a>
+                        <ul class="dropdown">
+                            <li><a href="#shisetu">施設概要</a></li>
+
+                            <li><a href="#access">アクセス</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="q_a.html">よくある質問</a>
+                        <ul class="dropdown">
+                            <li><a href="q_a.html#weather">気候・気温</a></li>
+                            <li><a href="q_a.html#facility">施設</a></li>
+                            <li><a href="q_a.html#about-park">パーク獅子吼</a></li>
+                            <li><a href="q_a.html#about-sky">スカイ獅子吼</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div><!--navi-->
+        </div><!--container-->
+    </header>
+
+    <h1 id="shisetu">アクセス</h1>
+
+
+    <!-- 住所-->
+    <div class="address-container">
+        <div class="address-text">
+            <h2 class="address">住所</h2>
+            <p>〒920-2113 石川県白山市八幡町リ110番地 <br>
+                <span style="color: red;">※カーナビ検索は近隣施設の白山比咩神社等を目的地にしてください。林道を案内される場合があります。</span>
+            </p>
+        </div>
+        <div class="address-map">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12838.999652233391!2d136.6405869!3d36.4394295!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5ff8463cd362cc83%3A0x3f84c482c370b5e8!2z542F5a2Q5ZC86auY5Y6f!5e0!3m2!1sja!2sjp!4v1695091185347!5m2!1sja!2sjp"
+                width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+
+
+    <!-- 連絡先----------------------------------------------------------------------------------->
+    <h2 class="tel">連絡先</h2>
+    <table class="tel-table">
+        <tbody>
+            <tr>
+                <td class="date">お問い合わせ先</td>
+                <td><span class="label">TEL</span></td>
+                <td class="text">FAX</td>
+
+            </tr>
+            <tr>
+                <td class="date">パーク、スカイ、ワールド館　等</td>
+                <td><span style="font-weight: bold;">０７６－２７３－８４４９</span></td>
+                <td><span style="font-weight: bold;">０７６－２７３－８４５０</span></td>
+
+            </tr>
+            <tr>
+                <td class="date">ゴンドラ</td>
+                <td><span style="font-weight: bold;">０７６－２７２－０６００</span></td>
+                <td><span style="font-weight: bold;">０７６－２７２－３６００</span></td>
+
+            </tr>
+        </tbody>
+    </table>
+
+
+    <!-- 開館時間----------------------------------------------------------------------------------->
+    <h2 class="time">開館時間</h2>
+    <div class="open">
+        <p> １０：００－１７：００　（冬季１０：００－１６：００）</p>
+    </div>
+    <!-- 休館日----------------------------------------------------------------------------------->
+    <h2 class="kyuukannbi">休館日</h2>
+    <div class="closed">
+        <p>火曜日（冬期間：火・金曜日）<br>
+            ※スカイ獅子吼（ゴンドラ）は４月中旬頃より運行開始！</p>
+    </div>
+
+
+    <!-- アクセス----------------------------------------------------------------------------------->
+    <!-- <h2 class="access">アクセス</h2> -->
+
+    <h2 class="access" id="access">アクセス</h2>
+    <div class="access-container">
+
+        <div class="access-container-1">
+            <img src="images/tizu.webp" alt="地図1">
+        </div>
+
+        <div class="access-container-2">
+            <img src="images/access.webp" alt="地図2">
+        </div>
+    </div>
+
+
+    <footer>
+        <div class="container">
+
+
+            <div class="footB">
+                <div class="footB_menu">
+                    <h3><a href="index.html">ホーム</a></h3>
+                    <ul>
+                        <li><a href="index.html#info">お知らせ</a></li>
+                        <li><a href="index.html#gallery">フォトギャラリー</a></li>
+                        <li><a href="index.html#food">グルメスポット</a></li>
+
+                    </ul>
+
+                </div><!--footB_menu-->
+
+
+
+                <div class="footB_menu">
+                    <h3><a href="sky.html">スカイ獅子吼</a></h3>
+                    <ul>
+                        <li><a href="sky.html#paraglider">パラグライダー</a></li>
+                        <li><a href="sky.html#kougen">高原センター</a></li>
+                        <li><a href="sky.html#cart">カート</a></li>
+                        <li><a href="sky.html#sori">そりゲレンデ</a></li>
+                        <li><a href="sky.html#dogrun">ドッグラン</a></li>
+                        <li><a href="sky.html#gondra">ゴンドラ</a></li>
+                        <li><a href="sky.html#tozan">登山</a></li>
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="park.html">パーク獅子吼</a></h3>
+                    <ul>
+                        <li><a href="park.html#kouryu">交流エリア</a></li>
+                        <li><a href="park.html#shishi">獅子ワールド館</a></li>
+                        <li><a href="park.html#fureai">ふれあい館</a></li>
+                        <li><a href="park.html#bbq">ＢＢＱ</a></li>
+                        <li><a href="park.html#hiroba">池辺いこいの広場</a></li>
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="syuuhen.html">周辺施設</a></h3>
+                    <ul>
+                        <li><a href="syuuhen.html#school-1">獅子吼高原<br>パラグライダー<br>スクール</a></li>
+                        <li><a href="syuuhen.html#school-2">スカイ獅子吼<br>パラグライダー<br>スクール</a></li>
+                        <li><a href="syuuhen.html#kontyuukan">ふれあい昆虫館</a></li>
+                        <li><a href="syuuhen.html#jumoku">樹木公園</a></li>
+                        <li><a href="syuuhen.html#hime">白山比咩神社</a></li>
+                        <li><a href="syuuhen.html#kinkenguu">金剣宮</a></li>
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="#top">アクセス</a></h3>
+                    <ul>
+                        <li><a href="#shisetu">施設概要</a></li>
+                        <li><a href="#access">アクセス</a></li>
+
+                    </ul>
+                </div><!--footB_menu-->
+
+                <div class="footB_menu">
+                    <h3><a href="q_a.html">よくある質問</a></h3>
+                    <ul>
+                        <li><a href="q_a.html#weather">気候・気温</a></li>
+                        <li><a href="q_a.html#facility">施設</a></li>
+                        <li><a href="q_a.html#about-park">パーク獅子吼</a></li>
+                        <li><a href="q_a.html#about-sky">スカイ獅子吼</a></li>
+
+                    </ul>
+                </div><!--footB_menu-->
+
+
+            </div><!--footB-->
+
+            <div class="footA">
+                <img src="images/logo.webp" alt="獅子吼高LOGOO">
+
+                <div class="footer-right">
+                    <div class="footer-text">
+                        <h2>獅子吼高原</h2>
+                        <p>〒920-2113 石川県白山市八幡町リ１１０番地<br>
+                            <a href="https://city-hakusan.com/shishiku/"
+                                target="_blank">https://city-hakusan.com/shishiku/</a>
+                        </p>
+                        <p>ゴンドラに関するお問い合わせは076-272-0600まで、<br>
+                            獅子ワールド館やその他のパーク獅子吼スカイ獅子吼エリアの園地に<br>関するお問い合わせは076-273-8449までどうぞ。</p>
+
+                    </div>
+                    <div class="sns-icon">
+                        <a href="https://city-hakusan.com/shishiku/" target="_blank"><img src="images/top_qr.webp"
+                                alt="ホームページURL"></a>
+                        <a href="https://www.instagram.com/shishikukogen?igsh=eTZuM25udzg2Zmxr" target="_blank"><img
+                                src="images/Instagram.webp" alt="InstagramのURL"></a>
+                        <a href="https://www.facebook.com/share/1BA4dkmYhJ/?mibextid=wwXIfr" target="_blank"><img
+                                src="images/Facebook.webp" alt="FacebookのURL"></a>
+                        <a href="https://x.com/hakusansi_kanko/status/1953755226554741083" target="_blank"><img
+                                src="images/X.webp" alt="XのURL"></a>
+                    </div>
+                </div>
+
+            </div><!--footA-->
+
+
+            <div class="footC">
+                <small>&copy; team Precure. All rights reserved.</small>
+            </div><!--footC-->
+
+        </div><!--container-->
+
+    </footer>
+
+    <a href="#top" class="gotop"><img src="images/top.webp" alt="トップに戻る"></a>
+</body>
+
+</html>

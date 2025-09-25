@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <title>たまごっち風</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Darumadrop+One&family=DotGothic16&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="bg_pattern Polka_v2">
+
+    <section class="daimaouchi-section">
+      <h1 class="page-title">とってもすごい『だいまおうっち』になるぞ~⭐</h1>
+      <p class="page-description">👿スキなデビル👿をえらんで「 だいまおうっち👑 」にしよう<br>
+        たべものをあげたり、いっしょにあそんだり、すごいデビルにするんだ。
+      </p>
+
+      <div class="tamago-row">
+        <div class="tamago-container tamago-1">
+          <div class="screen">
+            <div class="face">
+              <img src="kakka.jpg" alt="が〜っがっち">
+            </div>
+            <div class="button-panel">
+              <button class="button" data-action="bubble" data-emoji="🧋"></button>
+              <button class="button" data-action="star" data-emoji="🎸"></button>
+              <button class="button" data-action="heart" data-emoji="👿"></button>
+            </div>
+          </div>
+          <div class="logo-text">か〜っかっち</div>
+        </div>
+
+        <div class="tamago-description">
+          <h3>か〜っかっち</h3>
+          <p>サイズ　180cm<br>
+            好きな食べ物　タピオカ🍹<br>
+            好きなこと　デビルフレンドと演奏🎸<br>
+            生まれた日　紀元前98038年11月10日</p>
+        </div>
+      </div>
+
+
+      <div class="tamago-row">
+        <div class="tamago-container tamago-2">
+          <div class="screen">
+            <div class="face">
+              <img src="uesama.jpg" alt="matuken">
+            </div>
+            <div class="button-panel">
+              <button class="button" data-action="bubble" data-emoji="🍣"></button>
+              <button class="button" data-action="star" data-emoji="✨"></button>
+              <button class="button" data-action="heart" data-emoji="👿"></button>
+            </div>
+          </div>
+          <div class="logo-text">オレっち</div>
+        </div>
+
+        <div class="tamago-description">
+          <h3>オレっち</h3>
+          <p>サイズ　178cm
+            好きな食べ物　お寿司🍣<br>
+            好きなこと　サンバを踊ること<br>
+            誕生日　1953年11月28日<br>
+          </p>
+        </div>
+      </div>
+
+
+
+
+
+      <div class="tamago-row">
+        <div class="tamago-container tamago-3">
+          <div class="screen">
+            <div class="face">
+              <img src="last_boss.jpg" alt="satiko">
+            </div>
+            <div class="button-panel">
+              <button class="button" data-action="bubble" data-emoji="🍓"></button>
+              <button class="button" data-action="star" data-emoji="🎤"></button>
+              <button class="button" data-action="heart" data-emoji="👿"></button>
+            </div>
+          </div>
+          <div class="logo-text">さちこっち</div>
+        </div>
+
+        <div class="tamago-description">
+          <h3>さちこっち</h3>
+          <p>サイズ 165cm
+            好きな食べ物　イチゴ🍓<br>
+            好きなこと　毛玉と遊ぶこと🐈<br>
+            誕生日　1953年12月5日<br>
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+
+<script>
+
+
+  document.querySelectorAll('.tamago-container').forEach(tamago => {
+    const buttons = tamago.querySelectorAll('.button');
+    const face = tamago.querySelector('.face');
+
+    buttons.forEach(button => {
+      button.addEventListener('click', () => {
+        // 既存ギミック削除
+        face.querySelectorAll('.gimmick').forEach(el => el.remove());
+
+        // ボタンのアクションと絵文字取得
+        const action = button.getAttribute('data-action');
+        const emoji = button.getAttribute('data-emoji');
+
+        const gimmick = document.createElement('div');
+        gimmick.className = `gimmick ${action}`;
+        gimmick.textContent = emoji;
+
+        face.appendChild(gimmick);
+      });
+    });
+  });
+
+
+</script>
+
+
+
+</html>

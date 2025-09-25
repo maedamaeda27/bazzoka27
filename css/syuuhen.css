@@ -1,0 +1,785 @@
+@charset "utf-8";
+
+/* 共通**************ここから*********************************
+/* 基本設定： ページ全体 */
+html {
+  font-family: "Zen Maru Gothic", sans-serif;
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* ***********レスポンシブ************************************************* */
+@media screen and (max-width: 800px) {
+  body {
+    margin: 0 auto 0 auto;
+  }
+}
+
+/*------メイン画像領域-------------------------------------------*/
+
+.main-image {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-size: cover;
+  top: 70px;
+}
+
+.main-image img {
+  width: 100%;
+  height: 550px;
+  display: block;
+}
+
+.main-text-box {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  width: 80%;
+  height: 20%;
+  transform: translateX(-50%);
+  color: #333;
+  margin-left: 10px;
+}
+
+main-text-box {
+  display: none;
+}
+
+/* 美しい手取川扇状地が一望のもと*/
+
+.main-text-box h1 {
+  display: inline-block;
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  /* transform: translateX(-30%); */
+  color: #fff;
+  text-shadow: 2px 2px 10px rgb(255, 255, 255), -2px 2px 10px rgb(255, 251, 251),
+    2px -2px 10px black, -2px -2px 10px black;
+}
+
+
+
+.small-text-box {
+  display: none;
+}
+
+
+
+@media screen and (max-width: 800px) {
+  .main-image {
+    position: relative;
+  }
+
+  .main-text-box {
+    display: none;
+  }
+
+  .small-text-box {
+    width: 80%;
+    line-height: 1.8rem;
+    display: block;
+    position: absolute;
+    left: 0%;
+    top: 45%;
+    color: #fff;
+    text-shadow: 2px 2px 10px rgb(255, 255, 255),
+      -2px 2px 10px rgb(255, 251, 251), 2px -2px 10px black,
+      -2px -2px 10px black;
+    text-align: center;
+  }
+
+
+  .small-text-box h1 {
+    font-size: 1.2rem;
+
+
+  }
+}
+
+
+
+/* アイコン */
+
+.icon-list li {
+  text-align: center;
+  margin: 0px;
+  
+}
+
+.icon-list li a:hover {
+  opacity: 0.5;
+}
+
+.icon1 {
+  width: 130px;
+  /*100pxに画像の縮小*/
+}
+
+.icon2 {
+  width: 130px;
+  /*100pxに画像の縮小*/
+}
+
+.icon3 {
+  width: 130px;
+  /*100pxに画像の縮小*/
+}
+
+.icon4 {
+  width: 130px;
+  /*100pxに画像の縮小*/
+}
+
+.icon5 {
+  width: 130px;
+  /*100pxに画像の縮小*/
+}
+
+.icon6 {
+  width: 130px;
+  /*100pxに画像の縮小*/
+}
+
+.icon7 {
+  width: 130px;
+  /*100pxに画像の縮小*/
+}
+
+.icon {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  /* アイコン間の余白 */
+  justify-content: center;
+  /* 中央揃え（必要に応じて変更） */
+  margin-top: 100px;
+  
+
+}
+
+.icon-list {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.icon-list li {
+  text-align: center;
+  flex-direction: column;
+  display: flex;
+}
+
+@media screen and (max-width: 800px) {
+  .icon .icon-list {
+    display: flex;
+
+    flex-wrap: wrap;
+    /* 各アイテムの間隔 */
+    /* /* padding: 10px; */
+    margin: 0;
+    list-style: none;
+    /* liの点を消す */
+  }
+}
+
+/* ここから各コンテンツ紹介 */
+/* 全体の基本スタイル */
+.section {
+  padding: 40px;
+  background-color: #f9f0df;
+}
+
+/* 偶数セクション用背景（薄黄色） */
+.section:nth-of-type(odd) {
+  background-color: #ffffff;
+}
+
+/* 横並びの基本設定 */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* 画像左用に反転 */
+.section.reverse .container {
+  flex-direction: row-reverse;
+}
+
+/* テキスト部分 */
+.text-box {
+  max-width: 500px;
+  font-size: 16px;
+  color: #222;
+  line-height: 1.6;
+}
+
+.text-box p {
+  width: 450px;
+}
+
+/* 通常画像ボックス */
+
+.image-box {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  overflow: hidden;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* .image-box a:hover {
+opacity: 0.8;
+} */
+
+/*テーブル装飾*/
+
+.table-container {
+  max-width: 900px;
+  margin: auto;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 16px 20px;
+  text-align: left;
+  font-weight: 700;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+th {
+  background-color: #f0d096;
+  color: #333;
+  font-weight: 600;
+  width: 23%;
+}
+
+td {
+  color: #333;
+}
+
+
+
+a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.slide-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: image-fade 20s infinite;
+  transition: opacity 1s ease-in-out;
+}
+
+/* 各画像の表示タイミング */
+.image1 {
+  animation-delay: 0s;
+}
+
+.image2 {
+  animation-delay: 5s;
+}
+
+.image3 {
+  animation-delay: 10s;
+}
+
+.image4 {
+  animation-delay: 15s;
+}
+
+/* フェードアニメーション */
+@keyframes image-fade {
+  0% {
+    opacity: 0;
+  }
+
+  5% {
+    opacity: 1;
+  }
+
+  25% {
+    opacity: 1;
+  }
+
+  30% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+/* 周辺SNSアイコン */
+.syuhen-sns-icon {
+  width: 450px;
+  height: 50px;
+  display: flex;
+  justify-content: left;
+  gap: 20px;
+  padding-bottom: 0;
+}
+
+.syuhen-sns-icon a img {
+  width: 40px;
+}
+
+.syuhen-sns-icon a:hover {
+  opacity: 0.5;
+}
+
+/*----gallery領域-----------------------------------------------------*/
+
+.gallery {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.carousel {
+  display: flex;
+  width: calc(100% * 10);
+  /* 画像枚数に応じて変更 */
+  animation: slide 30s linear infinite;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  flex: 0 0 auto;
+  width: 300px;
+  /* 表示領域に合わせて調整 */
+}
+
+.item img {
+  width: 100%;
+  height: 280px;
+  display: block;
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-1000px);
+  }
+}
+
+
+
+/* レスポンシブ */
+
+/* ヘッダー */
+
+@media screen and (max-width: 800px) {
+  body {
+    margin: 0 auto 0 auto;
+  }
+}
+
+/* ********************************************************** */
+
+img {
+  max-width: 100%;
+}
+
+/* ヘッダー領域 */
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+/* コンテナ */
+header .header-container {
+  display: flex;
+  /* Flexboxでレイアウト */
+  justify-content: space-between;
+  /* 左右に分ける */
+  align-items: center;
+  /* 垂直方向に中央揃え */
+  width: 100%;
+  height: 70px;
+}
+
+/* ロゴボックス */
+.logo-box {
+  display: inline-block;
+  margin-top: 5px;
+  margin-left: 5px;
+}
+
+.headA img {
+  max-width: 500px;
+}
+
+/* ナビゲーション */
+#navi {
+  display: flex;
+  /* ナビゲーションアイテムを横並びに */
+  align-items: center;
+  /* 垂直方向に中央揃え */
+  /* color: #a94442; */
+  color: #000;
+}
+
+#navi ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  background-color: #fff;
+  /* color: #a94442; */
+  color: #000;
+  display: flex;
+  /* リストアイテムを横並びに */
+}
+
+#navi>ul>li {
+  position: relative;
+}
+
+#navi>ul>li>a {
+  /* color: #a94442; */
+  color: #000;
+  padding: 15px 20px;
+  display: block;
+  text-decoration: none;
+}
+
+#navi>ul>li:hover>a {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* ドロップダウンメニュー */
+#navi>ul>li>.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: rgba(255, 255, 255, 0.2);
+  min-width: 200px;
+}
+
+#navi>ul>li:hover>.dropdown {
+  display: block;
+}
+
+#navi>ul>li>.dropdown>li>a {
+  /* color: rgb(90, 33, 33); */
+  color: #000;
+  text-shadow: 1px 1px 0 #fff, -1px 1px 0 #fff, 1px -1px 0 #fff,
+    -1px -1px 0 #fff;
+  padding: 10px;
+  display: block;
+  text-decoration: none;
+}
+
+#navi>ul>li>.dropdown>li>a:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* ******ナビゲーションレスポンシブデザイン ************************************************************/
+
+.headC {
+  /* 800px以下で表示するため */
+  display: none;
+  /* 背景と枠消してアイコンだけ見せる */
+  background: none;
+  border: none;
+  font-size: 24px;
+  /* マウスオーバーのときにクリックできる*/
+  cursor: pointer;
+  /* 他のレイアウトとかぶらんようにする*/
+  margin-right: 20px;
+  z-index: 101;
+}
+
+/* レスポンシブ時に表示 */
+@media screen and (max-width: 1100px) {
+  /* トップロゴの大きさ */
+
+  .headA {
+    max-width: 90%;
+    max-height: 60px;
+  }
+
+  .headC {
+    display: block;
+    margin-left: auto;
+  }
+
+  #navi ul {
+    flex-direction: column;
+    align-items: center;
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: #fff;
+    width: 100%;
+  }
+
+  #navi.nav-open ul {
+    display: flex;
+  }
+
+  #navi>ul>li {
+    text-align: center;
+  }
+
+  #navi>ul>li>.dropdown {
+    position: static;
+  }
+
+  /* 2階層目（ドロップダウン）を完全に非表示 */
+  #navi>ul>li>.dropdown {
+    display: none !important;
+  }
+}
+
+/* 共通**************ここまで*******
+
+
+/*--- フッター領域 --------------------------------------------------------*/
+footer {
+  width: 100%;
+  height: auto;
+  margin-top: 30px;
+  background-image: url(../images/footer-copy.webp);
+  background-repeat: repeat-x;
+  background-size: contain;
+  color: #a94442;
+}
+
+footer .footer-container {
+  padding-top: 200px;
+  padding-bottom: 40px;
+}
+
+footer .footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.footA .footer-text h2 {
+  margin-bottom: 10px;
+}
+
+.footB {
+  flex: 0 0 100%;
+}
+
+.footC {
+  flex: 0 0 100%;
+}
+
+/* フッターA領域 */
+.footA {
+  display: flex;
+  margin-bottom: 30px;
+}
+
+.footA h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 3rem;
+  letter-spacing: 0.2em;
+}
+
+.footA p {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #000;
+}
+
+.footA a {
+  /* color: rgb(90, 33, 33); */
+  color: #000;
+  text-decoration: none;
+}
+
+.footA .footer-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.footA .sns-icon {
+  display: flex;
+  gap: 30px;
+  margin-top: 10px;
+}
+
+.footA .sns-icon img {
+  width: 100px;
+  height: 100px;
+}
+
+.footA .sns-icon a:hover {
+  opacity: 0.8;
+}
+
+/* フッターB領域 */
+.footB .footB_menu {
+  margin-bottom: 20px;
+}
+
+.footB h3 a {
+  margin-top: 0;
+  margin-bottom: 10px;
+  border-bottom: solid 1px #a94442;
+  font-size: 1.2rem;
+  color: #a94442;
+}
+
+.footB ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footB a {
+  display: block;
+  padding: 5px;
+  /* color: rgb(90, 33, 33); */
+  color: #000;
+  font-size: 0.8rem;
+  text-decoration: none;
+  line-height: 1.5rem;
+}
+
+.footB a:hover {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.footB {
+  display: flex;
+}
+
+.footB .footB_menu {
+  flex: 1;
+  margin-right: 20px;
+}
+
+/* フッターC領域 */
+.footC {
+  font-size: 12px;
+  text-align: center;
+  color: #000;
+}
+
+/* *****レスポンシブ **********************************/
+@media screen and (max-width: 800px) {
+  footer .footer-container {
+    padding-top: 100px;
+  }
+
+  footer .footer-container .footB {
+    flex-direction: column;
+    width: 100%;
+    /* padding: 0 15px; */
+    text-align: center;
+  }
+
+  .footB .footB_menu {
+    margin-bottom: 0px;
+  }
+
+  footer .footer-container .footB h3 a {
+    display: inline-block;
+    width: 70%;
+  }
+
+  footer .footer-container .footB ul li {
+    display: none;
+  }
+
+  footer .footer-container .footA {
+    flex-direction: column;
+    width: 100%;
+
+    text-align: center;
+  }
+
+  footer .footer-container .footA img {
+    width: 50%;
+    margin: 0 auto 0 auto;
+  }
+
+  .footA .sns-icon {
+    gap: 0px;
+  }
+
+  .footA .sns-icon a {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+/* --右下のgotop--------------------------- */
+.gotop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1;
+}
+
+.gotop:hover {
+  opacity: 0.8;
+}
+
+.gotop img {
+  width: 100px;
+  height: 100px;
+}
+
+/* レスポンシブ *****************************************************************************/
+@media screen and (max-width: 800px) {
+  .gotop {
+    display: none;
+  }
+}
